@@ -1,44 +1,98 @@
-"""Fig. 1 of the paper: the last frame of two simulator rollouts side by side.
+"""Fig. 1: LIBERO-10 task 4 ("put the white mug on the left plate and put the yellow and white mug on
+the right plate"), scene L4_original_025. Top row: the deployed program P, whose decisions all ten
+sampled programs share on all 75 test scenes. Bottom row: the interpretation program "opposite-facing
+observer" (data/gpt/libero_10/programs/t4/interp_1.py). Frames are evenly spaced over each simulator
+rollout. Needs LIBERO (third_party/LIBERO) plus imageio and pillow; run from the repository root:
 
-Rollouts come from icd/rollout.py --video on LIBERO-90 scene N65_original_027
-("put the red mug on the left plate") with data/gpt/libero_90/programs/t65/P.py (left) and
-interp_1.py, the "opposite-viewer left" interpretation (right):
-
-  python make_fig1.py <P.mp4> <interp.mp4> ../fig1_l90_t65_P_vs_interp.png
+  python paper/figures/src/make_fig1.py
 """
+import glob
+import json
+import os
+import subprocess
 import sys
+import tempfile
 
 import imageio.v2 as imageio
 from PIL import Image, ImageDraw, ImageFont
 
-RED, BLUE, INK = (198, 40, 40), (29, 90, 166), (31, 35, 40)
-FONT = "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf"
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
+ICD = os.path.join(ROOT, "icd")
+sys.path.insert(0, ICD)
+import replay  # noqa: E402
+
+EXP = os.path.join(ROOT, "data", "gpt", "libero_10")
+TASK, SCENE = 4, "L4_original_025"
+OUT = os.path.join(ROOT, "paper", "figures", "fig1_l10_t4_filmstrip.png")
+RED, BLUE, INK, MUTED = (198, 40, 40), (29, 90, 166), (31, 35, 40), (87, 96, 106)
+N_FRAMES, FRAME = 5, 256
+BOLD = "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf"
+REG = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"   # has the → glyph; Noto Sans does not
 
 
-def last_frame(path):
-    r = imageio.get_reader(path)
-    frame = None
-    for frame in r:
-        pass
-    return Image.fromarray(frame)
+def pick():
+    """The scene, P, and the interpretation program that is correct on the most test scenes; also
+    how many test scenes look like the figure (P wrong, all samples agree with P, interpretation right)."""
+    scenes = [json.loads(l) for l in open(os.path.join(EXP, "scenes.jsonl"))]
+    test = [s for s in scenes if s["task"] == TASK and s["split"] == "test"]
+    man = [m for m in map(json.loads, open(os.path.join(EXP, "programs", "manifest.jsonl"))) if m["task"] == TASK]
+    load = lambda m: replay.load_program(os.path.join(EXP, m["program"]))  # noqa: E731
+    P = next(m for m in man if m["role"] == "P")
+    fP, fS = load(P), [load(m) for m in man if m["prompt"] in ("independent", "rewrite")]
+    interps = [m for m in man if m["prompt"] == "interpretation"]
+    fI = {m["program"]: load(m) for m in interps}
+    I = max(interps, key=lambda m: sum(replay.replay_one(fI[m["program"]], s)[3] for s in test))
+    good = [s for s in test if not replay.replay_one(fP, s)[3] and replay.replay_one(fI[I["program"]], s)[3]
+            and all(replay.replay_one(f, s)[0] == replay.replay_one(fP, s)[0] for f in fS)]
+    return next(s for s in scenes if s["scene_id"] == SCENE), P, I, len(good), len(test)
 
 
-def main(p_video, i_video, out):
-    left, right = last_frame(p_video), last_frame(i_video)
-    w, h = left.size
-    head, gap = 56, 12
-    canvas = Image.new("RGB", (2 * w + gap, h + head), "white")
-    canvas.paste(left, (0, head))
-    canvas.paste(right, (w + gap, head))
+def frames(scene, programs, work):
+    """N_FRAMES evenly spaced frames of a LIBERO rollout of each program."""
+    path = os.path.join(work, "scene.jsonl")
+    open(path, "w").write(json.dumps(scene) + "\n")
+    rows = []
+    for m in programs:
+        out = os.path.join(work, os.path.basename(m["program"])[:-3])
+        subprocess.run([sys.executable, "rollout.py", "--scenes", path, "--ids", scene["scene_id"],
+                        "--program", os.path.join(EXP, m["program"]), "--video", "--size", "512", "--out", out],
+                       cwd=ICD, check=True, capture_output=True)
+        reader = imageio.get_reader(glob.glob(os.path.join(out, "videos", "*.mp4"))[0])
+        video = [f for f in reader.iter_data()]       # list(reader) asks len(), which is inf for ffmpeg
+        idx = [round(i * (len(video) - 1) / (N_FRAMES - 1)) for i in range(N_FRAMES)]
+        rows.append([Image.fromarray(video[i]).resize((FRAME, FRAME)) for i in idx])
+    return rows
+
+
+def compose(rows, titles, notes, header, out):
+    """Two filmstrips (P above, interpretation below), each with a title and an action summary."""
+    gap, top, title_h, note_h = 6, 40, 30, 26
+    row_h = title_h + FRAME + note_h
+    width = N_FRAMES * FRAME + (N_FRAMES - 1) * gap
+    canvas = Image.new("RGB", (width, top + 2 * row_h + 8), "white")
     d = ImageDraw.Draw(canvas)
-    font = ImageFont.truetype(FONT, 22)
-    for x0, txt, col in ((0, "P and all 10 samples: robot's left (wrong)", RED),
-                         (w + gap, "Interpretation program: viewer's left", BLUE)):
-        tw = d.textlength(txt, font=font)
-        d.text((x0 + (w - tw) / 2, 12), txt, fill=col, font=font)
+    d.text((4, 6), header, fill=INK, font=ImageFont.truetype(BOLD, 20))
+    for r, (imgs, title, note, col) in enumerate(zip(rows, titles, notes, (RED, BLUE))):
+        y0 = top + r * row_h
+        d.text((4, y0 + 2), title, fill=col, font=ImageFont.truetype(BOLD, 18))
+        for i, img in enumerate(imgs):
+            canvas.paste(img, (i * (FRAME + gap), y0 + title_h))
+        d.text((4, y0 + title_h + FRAME + 3), note, fill=MUTED, font=ImageFont.truetype(REG, 15))
     canvas.save(out)
-    print("wrote", out, canvas.size)
+
+
+def main():
+    scene, P, I, n_good, n_test = pick()
+    with tempfile.TemporaryDirectory() as work:
+        rows = frames(scene, (P, I), work)
+    compose(rows,
+            ["P and all 10 sampled programs: left and right in the robot's frame (silent failure)",
+             "Interpretation program: left and right as seen by an observer facing the robot (success)"],
+            ["white mug → camera's right plate,  yellow and white mug → camera's left plate",
+             "white mug → camera's left plate,  yellow and white mug → camera's right plate"],
+            f'"{scene["instruction"]}"', OUT)
+    print("wrote", OUT, f"({n_good} of {n_test} test scenes look like this)")
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    main()
