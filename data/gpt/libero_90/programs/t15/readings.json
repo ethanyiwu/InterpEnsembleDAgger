@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "Robot left\u2013right middle",
+   "reading": "Select the black bowl with the median center y-coordinate in the robot frame and place it at the center of the cabinet\u2019s exterior top surface."
+  },
+  {
+   "name": "Robot front\u2013back middle",
+   "reading": "Select the black bowl with the median center x-coordinate in the robot frame and place it at the center of the cabinet\u2019s exterior top surface."
+  },
+  {
+   "name": "Viewer-relative middle",
+   "reading": "Select the black bowl with the median horizontal center coordinate in the speaker\u2019s view and place it at the center of the cabinet\u2019s exterior top surface."
+  },
+  {
+   "name": "Geometric middle",
+   "reading": "Select the black bowl whose center is closest by horizontal Euclidean distance to the centroid of all black-bowl centers and place it at the center of the cabinet\u2019s exterior top surface."
+  },
+  {
+   "name": "Broad black classification",
+   "reading": "Treat black and sufficiently dark gray bowls as black bowls, select the one with the median center y-coordinate in the robot frame, and place it at the center of the cabinet\u2019s exterior top surface."
+  },
+  {
+   "name": "Nearest supported top placement",
+   "reading": "Select the black bowl with the median center y-coordinate in the robot frame and place it at the collision-free, fully supported location on the cabinet\u2019s exterior top surface requiring the least horizontal displacement from its initial center."
+  }
+ ],
+ "raw": "(from the new-prompt check, 2026-12-10)"
+}

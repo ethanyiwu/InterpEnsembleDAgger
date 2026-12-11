@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "Robot-relative rightmost",
+   "reading": "Pick one mug bearing both yellow and white and place it centered on the plate with the smallest center y-coordinate."
+  },
+  {
+   "name": "Opposite-viewer rightmost",
+   "reading": "Pick one mug bearing both yellow and white and place it centered on the plate with the largest center y-coordinate, interpreting right from a viewer facing the robot."
+  },
+  {
+   "name": "Right of the mug",
+   "reading": "Pick one mug bearing both yellow and white and place it centered on the nearest plate by Euclidean center distance among plates whose centers lie to the mug's right, at a smaller y-coordinate."
+  },
+  {
+   "name": "Rightmost by bounding edge",
+   "reading": "Pick one mug bearing both yellow and white and place it centered on the plate whose bounding box extends farthest right, minimizing its center y-coordinate minus half its y-size."
+  },
+  {
+   "name": "Two coordinated mugs",
+   "reading": "Interpret yellow and white as naming two mugs, one yellow and one white, and place both on the plate with the smallest center y-coordinate."
+  },
+  {
+   "name": "Supported without centering",
+   "reading": "Pick one mug bearing both yellow and white and place it anywhere stably supported by the plate with the smallest center y-coordinate, without requiring the mug and plate centers to align."
+  }
+ ],
+ "raw": "(from the new-prompt check, 2026-12-10)"
+}

@@ -1,0 +1,25 @@
+{
+ "readings": [
+  {
+   "name": "Robot-frame centers",
+   "reading": "Place the solid-white mug on the plate with the greatest center y coordinate and the single bicolored yellow-and-white mug on the plate with the smallest center y coordinate."
+  },
+  {
+   "name": "Opposite-facing observer",
+   "reading": "Interpret left and right from an observer facing the robot, placing the solid-white mug on the plate with the smallest center y coordinate and the bicolored yellow-and-white mug on the plate with the greatest center y coordinate."
+  },
+  {
+   "name": "Bounding-box extremes",
+   "reading": "Using robot-frame left and right, place the solid-white mug on the plate whose bounding box extends farthest toward positive y and the bicolored yellow-and-white mug on the plate whose bounding box extends farthest toward negative y."
+  },
+  {
+   "name": "Inclusive white description",
+   "reading": "Allow any mug containing white, including a yellow-and-white mug, to satisfy 'the white mug,' placing the selected referent on the plate with greatest center y and then placing the bicolored yellow-and-white mug on the plate with smallest center y."
+  },
+  {
+   "name": "Two coordinated mugs",
+   "reading": "Read 'the yellow and white mug' as an abbreviated reference to a yellow mug and a separate white mug, first placing the white mug on the plate with greatest center y and then placing both mugs on the plate with smallest center y."
+  }
+ ],
+ "raw": "(from the new-prompt check, 2026-12-10)"
+}

@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "median-lateral",
+   "reading": "Pick the black bowl whose y-coordinate (left-right from the robot's view) is the median among all black bowls, and place it on the cabinet's top surface."
+  },
+  {
+   "name": "median-depth",
+   "reading": "Pick the black bowl whose x-coordinate (near-far from the robot) is the median among all black bowls, and place it on the cabinet's top surface."
+  },
+  {
+   "name": "median-along-principal-axis",
+   "reading": "Find the horizontal axis along which the black bowls are most spread out, pick the bowl whose projection onto that axis is the median, and place it on the cabinet's top surface."
+  },
+  {
+   "name": "closest-to-bowl-centroid",
+   "reading": "Pick the black bowl with the smallest horizontal Euclidean distance to the centroid of all black bowls, and place it on the cabinet's top surface."
+  },
+  {
+   "name": "most-between-others",
+   "reading": "Pick the black bowl with the smallest sum of horizontal distances to the other black bowls, and place it on the cabinet's top surface."
+  },
+  {
+   "name": "closest-to-scene-center",
+   "reading": "Pick the black bowl closest horizontally to the center of the tabletop scene (the centroid of all objects, including the plate), and place it on the cabinet's top surface."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"median-lateral\", \"reading\": \"Pick the black bowl whose y-coordinate (left-right from the robot's view) is the median among all black bowls, and place it on the cabinet's top surface.\"},\n  {\"name\": \"median-depth\", \"reading\": \"Pick the black bowl whose x-coordinate (near-far from the robot) is the median among all black bowls, and place it on the cabinet's top surface.\"},\n  {\"name\": \"median-along-principal-axis\", \"reading\": \"Find the horizontal axis along which the black bowls are most spread out, pick the bowl whose projection onto that axis is the median, and place it on the cabinet's top surface.\"},\n  {\"name\": \"closest-to-bowl-centroid\", \"reading\": \"Pick the black bowl with the smallest horizontal Euclidean distance to the centroid of all black bowls, and place it on the cabinet's top surface.\"},\n  {\"name\": \"most-between-others\", \"reading\": \"Pick the black bowl with the smallest sum of horizontal distances to the other black bowls, and place it on the cabinet's top surface.\"},\n  {\"name\": \"closest-to-scene-center\", \"reading\": \"Pick the black bowl closest horizontally to the center of the tabletop scene (the centroid of all objects, including the plate), and place it on the cabinet's top surface.\"}\n]\n```\n"
+}

@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "robot-frame left/right, exact descriptions",
+   "reading": "Pick the mug whose description is exactly 'white mug' and place it on the plate with the larger y (robot's left), then pick the mug described exactly as 'yellow and white mug' and place it on the plate with the smaller y (robot's right)."
+  },
+  {
+   "name": "viewer-frame (facing robot) left/right",
+   "reading": "Treat left/right from the perspective of a person facing the robot across the table, so the 'white mug' goes on the plate with the smaller y and the 'yellow and white mug' goes on the plate with the larger y."
+  },
+  {
+   "name": "relative left/right between the two plates only",
+   "reading": "Rank only the plates by y and call the higher-y one 'left' and the lower-y one 'right', regardless of their position relative to the robot's centerline, so a scene with both plates on one side still yields one left and one right plate."
+  },
+  {
+   "name": "left/right relative to table/workspace center",
+   "reading": "A plate counts as 'left' or 'right' only if its y is positive or negative relative to the table center (y=0), and the mugs are placed on the plate on the corresponding side of that center line, failing or choosing nearest if both plates lie on the same side."
+  },
+  {
+   "name": "substring color match for 'white mug'",
+   "reading": "'White mug' is matched as any mug whose description contains 'white', so after assigning the 'yellow and white mug' to the right plate, the remaining white-containing mug (or the first/closest one including the two-tone mug if it's the only candidate) goes on the left plate."
+  },
+  {
+   "name": "nearest-mug-to-plate assignment",
+   "reading": "Identify each target mug by description but, if several mugs match, choose the matching mug closest (Euclidean xy distance) to its destination plate, placing the white one on the robot-left plate and the yellow-and-white one on the robot-right plate."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"robot-frame left/right, exact descriptions\", \"reading\": \"Pick the mug whose description is exactly 'white mug' and place it on the plate with the larger y (robot's left), then pick the mug described exactly as 'yellow and white mug' and place it on the plate with the smaller y (robot's right).\"},\n  {\"name\": \"viewer-frame (facing robot) left/right\", \"reading\": \"Treat left/right from the perspective of a person facing the robot across the table, so the 'white mug' goes on the plate with the smaller y and the 'yellow and white mug' goes on the plate with the larger y.\"},\n  {\"name\": \"relative left/right between the two plates only\", \"reading\": \"Rank only the plates by y and call the higher-y one 'left' and the lower-y one 'right', regardless of their position relative to the robot's centerline, so a scene with both plates on one side still yields one left and one right plate.\"},\n  {\"name\": \"left/right relative to table/workspace center\", \"reading\": \"A plate counts as 'left' or 'right' only if its y is positive or negative relative to the table center (y=0), and the mugs are placed on the plate on the corresponding side of that center line, failing or choosing nearest if both plates lie on the same side.\"},\n  {\"name\": \"substring color match for 'white mug'\", \"reading\": \"'White mug' is matched as any mug whose description contains 'white', so after assigning the 'yellow and white mug' to the right plate, the remaining white-containing mug (or the first/closest one including the two-tone mug if it's the only candidate) goes on the left plate.\"},\n  {\"name\": \"nearest-mug-to-plate assignment\", \"reading\": \"Identify each target mug by description but, if several mugs match, choose the matching mug closest (Euclidean xy distance) to its destination plate, placing the white one on the robot-left plate and the yellow-and-white one on the robot-right plate.\"}\n]\n```\n"
+}

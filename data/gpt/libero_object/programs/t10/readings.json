@@ -1,0 +1,25 @@
+{
+ "readings": [
+  {
+   "name": "One food can",
+   "reading": "Pick any one can containing food and place it fully inside the basket."
+  },
+  {
+   "name": "All food cans",
+   "reading": "Pick every can containing food and place each fully inside the basket."
+  },
+  {
+   "name": "All canned preserves",
+   "reading": "Pick every container of food preserved by canning, including glass canning jars, and place each fully inside the basket."
+  },
+  {
+   "name": "Category-based selection",
+   "reading": "Pick every object with category 'can', regardless of its described contents, and place each fully inside the basket."
+  },
+  {
+   "name": "Center-based containment",
+   "reading": "Pick every can containing food and place each with its center inside the basket's interior, allowing part of the can to protrude."
+  }
+ ],
+ "raw": "[\n  {\n    \"name\": \"One food can\",\n    \"reading\": \"Pick any one can containing food and place it fully inside the basket.\"\n  },\n  {\n    \"name\": \"All food cans\",\n    \"reading\": \"Pick every can containing food and place each fully inside the basket.\"\n  },\n  {\n    \"name\": \"All canned preserves\",\n    \"reading\": \"Pick every container of food preserved by canning, including glass canning jars, and place each fully inside the basket.\"\n  },\n  {\n    \"name\": \"Category-based selection\",\n    \"reading\": \"Pick every object with category 'can', regardless of its described contents, and place each fully inside the basket.\"\n  },\n  {\n    \"name\": \"Center-based containment\",\n    \"reading\": \"Pick every can containing food and place each with its center inside the basket's interior, allowing part of the can to protrude.\"\n  }\n]"
+}

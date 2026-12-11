@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "yellow only",
+   "reading": "Pick up every block whose color is exactly yellow and place each one in the blue bowl."
+  },
+  {
+   "name": "yellow and orange",
+   "reading": "Pick up every block whose color is yellow or orange (warm sun hues) and place each one in the blue bowl."
+  },
+  {
+   "name": "yellow, orange, and red",
+   "reading": "Pick up every block whose color is yellow, orange, or red (including sunset/sunrise hues) and place each one in the blue bowl."
+  },
+  {
+   "name": "gold/yellow family",
+   "reading": "Pick up every block whose color is in the yellow family including gold or amber shades, excluding orange and red, and place each one in the blue bowl."
+  },
+  {
+   "name": "single closest-match block",
+   "reading": "Pick up only the one block whose color best matches the sun (the most yellow block) and place it in the blue bowl, even if the plural suggests more."
+  },
+  {
+   "name": "white/pale yellow included",
+   "reading": "Pick up every block whose color is yellow or white (bright sunlight color) and place each one in the blue bowl."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"yellow only\", \"reading\": \"Pick up every block whose color is exactly yellow and place each one in the blue bowl.\"},\n  {\"name\": \"yellow and orange\", \"reading\": \"Pick up every block whose color is yellow or orange (warm sun hues) and place each one in the blue bowl.\"},\n  {\"name\": \"yellow, orange, and red\", \"reading\": \"Pick up every block whose color is yellow, orange, or red (including sunset/sunrise hues) and place each one in the blue bowl.\"},\n  {\"name\": \"gold/yellow family\", \"reading\": \"Pick up every block whose color is in the yellow family including gold or amber shades, excluding orange and red, and place each one in the blue bowl.\"},\n  {\"name\": \"single closest-match block\", \"reading\": \"Pick up only the one block whose color best matches the sun (the most yellow block) and place it in the blue bowl, even if the plural suggests more.\"},\n  {\"name\": \"white/pale yellow included\", \"reading\": \"Pick up every block whose color is yellow or white (bright sunlight color) and place each one in the blue bowl.\"}\n]\n```\n"
+}

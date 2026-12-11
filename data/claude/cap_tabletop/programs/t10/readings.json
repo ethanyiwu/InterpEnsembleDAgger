@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "nearest to red block (center, 2D)",
+   "reading": "Pick up the red block and place it in the bowl whose center has the smallest horizontal (x, y) Euclidean distance to the red block's center."
+  },
+  {
+   "name": "nearest to red block (edge gap)",
+   "reading": "Pick up the red block and place it in the bowl whose bounding box has the smallest gap to the red block's bounding box, measured surface to surface rather than center to center."
+  },
+  {
+   "name": "nearest to robot base",
+   "reading": "Pick up the red block and place it in the bowl whose center is closest to the robot's base at the origin (0, 0)."
+  },
+  {
+   "name": "nearest to gripper",
+   "reading": "Pick up the red block and place it in the bowl whose center is closest to the gripper's current position at the time the instruction is given."
+  },
+  {
+   "name": "nearest to viewer across table",
+   "reading": "Pick up the red block and place it in the bowl closest to a viewer facing the robot from the far side of the table, i.e. the bowl with the largest x coordinate."
+  },
+  {
+   "name": "nearest in depth to red block",
+   "reading": "Pick up the red block and place it in the bowl whose forward (x) coordinate differs least from the red block's x coordinate, ignoring left-right offset."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"nearest to red block (center, 2D)\", \"reading\": \"Pick up the red block and place it in the bowl whose center has the smallest horizontal (x, y) Euclidean distance to the red block's center.\"},\n  {\"name\": \"nearest to red block (edge gap)\", \"reading\": \"Pick up the red block and place it in the bowl whose bounding box has the smallest gap to the red block's bounding box, measured surface to surface rather than center to center.\"},\n  {\"name\": \"nearest to robot base\", \"reading\": \"Pick up the red block and place it in the bowl whose center is closest to the robot's base at the origin (0, 0).\"},\n  {\"name\": \"nearest to gripper\", \"reading\": \"Pick up the red block and place it in the bowl whose center is closest to the gripper's current position at the time the instruction is given.\"},\n  {\"name\": \"nearest to viewer across table\", \"reading\": \"Pick up the red block and place it in the bowl closest to a viewer facing the robot from the far side of the table, i.e. the bowl with the largest x coordinate.\"},\n  {\"name\": \"nearest in depth to red block\", \"reading\": \"Pick up the red block and place it in the bowl whose forward (x) coordinate differs least from the red block's x coordinate, ignoring left-right offset.\"}\n]\n```\n"
+}

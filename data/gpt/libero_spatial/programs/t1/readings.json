@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "Nearest tabletop center",
+   "reading": "Among objects categorized as bowls and described as black, pick the one whose center is closest to the ramekin\u2019s center in the horizontal x\u2013y plane and place it centered on and supported by the plate."
+  },
+  {
+   "name": "Nearest three-dimensional center",
+   "reading": "Among black objects categorized as bowls, pick the one minimizing three-dimensional Euclidean center distance to the ramekin and place it centered on and supported by the plate."
+  },
+  {
+   "name": "Nearest footprint edge",
+   "reading": "Among black objects categorized as bowls, pick the one with the smallest gap between its bounding-box footprint and the ramekin\u2019s footprint and place it centered on and supported by the plate."
+  },
+  {
+   "name": "Adjacency rather than nearest",
+   "reading": "Treat every black object categorized as a bowl whose horizontal footprint lies within a context-dependent adjacency tolerance of the ramekin\u2019s footprint as an eligible pickup, and place one eligible object centered on and supported by the plate."
+  },
+  {
+   "name": "Broad bowl description",
+   "reading": "Treat any black bowl-shaped vessel, including a ramekin or another differently categorized vessel, as a bowl candidate, pick the candidate other than the reference ramekin with the nearest horizontal center to it, and place it centered on and supported by the plate."
+  },
+  {
+   "name": "Nearest supported placement",
+   "reading": "Pick the black object categorized as a bowl whose horizontal center is nearest the ramekin\u2019s, then place it at the nearest feasible position to its original location where the plate supports its base, allowing an off-center placement."
+  }
+ ],
+ "raw": "(from the new-prompt check, 2026-12-10)"
+}

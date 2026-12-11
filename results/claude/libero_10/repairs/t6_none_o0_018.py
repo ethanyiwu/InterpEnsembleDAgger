@@ -1,0 +1,50 @@
+def program(robot):
+    def find(pred):
+        return next(o for o in robot.objects() if pred(o))
+
+    is_plate = lambda o: o.category == "plate"
+    is_mug = lambda o: o.category == "mug" and "white" in o.description.lower()
+    is_pudding = lambda o: "pudding" in o.description.lower()
+
+    def mug_ok():
+        m, p = find(is_mug), find(is_plate)
+        return (abs(m.pos[0] - p.pos[0]) < max(p.size[0], m.size[0]) / 2 + 0.02 and
+                abs(m.pos[1] - p.pos[1]) < max(p.size[1], m.size[1]) / 2 + 0.02 and
+                m.pos[2] - m.size[2] / 2 > p.pos[2] - p.size[2] / 2)
+
+    def pud_ok():
+        d, p = find(is_pudding), find(is_plate)
+        return (d.pos[1] < p.pos[1] - p.size[1] / 2 and
+                abs(d.pos[0] - p.pos[0]) < p.size[0] / 2 + 0.08 and
+                p.pos[1] - d.pos[1] < 0.3)
+
+    def pud_target(i):
+        p, m, d = find(is_plate), find(is_mug), find(is_pudding)
+        edge = p.pos[1] - p.size[1] / 2
+        if mug_ok():
+            edge = min(edge, m.pos[1] - max(m.size[0], m.size[1]) / 2)
+        margin = [0.04, 0.06, 0.03][i % 3]
+        dx = [0.0, -0.02, 0.02][i % 3]
+        y = max(edge - max(d.size[0], d.size[1]) / 2 - margin, p.pos[1] - 0.22)
+        return p.pos[0] + dx, y
+
+    def do(pred, place, ok):
+        for i in range(4):
+            try:
+                robot.grasp(find(pred))
+            except PrimitiveError:
+                continue
+            try:
+                place(i)
+            except PrimitiveError:
+                pass
+            if ok():
+                return True
+        return False
+
+    if not mug_ok():
+        do(is_mug, lambda i: robot.place_on(find(is_plate)), mug_ok)
+    if not pud_ok():
+        do(is_pudding, lambda i: robot.place_at(*pud_target(i)), pud_ok)
+    if not mug_ok():
+        do(is_mug, lambda i: robot.place_on(find(is_plate)), mug_ok)

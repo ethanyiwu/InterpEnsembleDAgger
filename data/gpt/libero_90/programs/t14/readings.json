@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "Left-to-right middle",
+   "reading": "Choose a middle-ranked black bowl when black bowls are ordered by robot-frame y coordinate, and place it upright at the plate\u2019s center."
+  },
+  {
+   "name": "Front-to-back middle",
+   "reading": "Choose a middle-ranked black bowl when black bowls are ordered by robot-frame x coordinate, and place it upright at the plate\u2019s center."
+  },
+  {
+   "name": "Nearest group centroid",
+   "reading": "Choose the black bowl with the smallest Euclidean distance in the tabletop plane to the centroid of the black bowls\u2019 centers, and place it upright at the plate\u2019s center."
+  },
+  {
+   "name": "Smallest total distance",
+   "reading": "Choose the black bowl minimizing the sum of Euclidean distances in the tabletop plane to the other black bowls, and place it upright at the plate\u2019s center."
+  },
+  {
+   "name": "Central among all bowls",
+   "reading": "Choose the black bowl nearest the centroid of all bowls\u2019 centers in the tabletop plane, including bowls of other colors, and place it upright at the plate\u2019s center."
+  },
+  {
+   "name": "Anywhere supported by plate",
+   "reading": "Choose a middle-ranked black bowl when black bowls are ordered by robot-frame y coordinate, and place it upright anywhere its entire base is supported by the plate."
+  }
+ ],
+ "raw": "(from the new-prompt check, 2026-12-10)"
+}

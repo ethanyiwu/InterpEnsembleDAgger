@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "max-x front",
+   "reading": "Pick the black bowl with the largest x coordinate (farthest along the robot's forward axis) and place it on the plate."
+  },
+  {
+   "name": "nearest-to-robot front",
+   "reading": "Pick the black bowl with the smallest x coordinate (closest to the robot and viewer, i.e. the front edge of the table from the robot's side) and place it on the plate."
+  },
+  {
+   "name": "euclidean nearest to robot base",
+   "reading": "Pick the black bowl with the smallest 3D Euclidean distance to the robot base and place it on the plate, so lateral y offset also counts, not just x."
+  },
+  {
+   "name": "in front of the plate",
+   "reading": "Treat 'front' as relative to the plate: among black bowls whose x is greater than the plate's x (ahead of the plate along +x), pick the one closest to the plate and place it on the plate."
+  },
+  {
+   "name": "front relative to cabinet",
+   "reading": "Treat 'front' as the side of the cabinet fixture's front face: pick the black bowl closest to the area in front of the cabinet's opening and place it on the plate."
+  },
+  {
+   "name": "any bowl category",
+   "reading": "Ignore the color word and consider every object with category=bowl, choosing the frontmost (largest x) one to place on the plate, even if its description is not 'black'."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"max-x front\", \"reading\": \"Pick the black bowl with the largest x coordinate (farthest along the robot's forward axis) and place it on the plate.\"},\n  {\"name\": \"nearest-to-robot front\", \"reading\": \"Pick the black bowl with the smallest x coordinate (closest to the robot and viewer, i.e. the front edge of the table from the robot's side) and place it on the plate.\"},\n  {\"name\": \"euclidean nearest to robot base\", \"reading\": \"Pick the black bowl with the smallest 3D Euclidean distance to the robot base and place it on the plate, so lateral y offset also counts, not just x.\"},\n  {\"name\": \"in front of the plate\", \"reading\": \"Treat 'front' as relative to the plate: among black bowls whose x is greater than the plate's x (ahead of the plate along +x), pick the one closest to the plate and place it on the plate.\"},\n  {\"name\": \"front relative to cabinet\", \"reading\": \"Treat 'front' as the side of the cabinet fixture's front face: pick the black bowl closest to the area in front of the cabinet's opening and place it on the plate.\"},\n  {\"name\": \"any bowl category\", \"reading\": \"Ignore the color word and consider every object with category=bowl, choosing the frontmost (largest x) one to place on the plate, even if its description is not 'black'.\"}\n]\n```\n"
+}

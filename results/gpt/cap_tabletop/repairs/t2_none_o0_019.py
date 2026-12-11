@@ -1,0 +1,14 @@
+def program(robot):
+    objects = robot.objects()
+    bowl = next(o for o in objects if o.category == "bowl"
+                and "brown" in o.description.lower().split())
+    cool = {"blue", "green", "cyan", "purple", "violet", "indigo",
+            "teal", "turquoise", "aqua", "lavender"}
+    blocks = [o for o in objects if o.category == "block"
+              and cool.intersection(o.description.lower().replace("-", " ").split())]
+
+    x, y, _ = bowl.pos
+    offset = min(0.024, bowl.size[0] / 5) if len(blocks) == 2 else 0
+    for i, block in enumerate(blocks):
+        robot.grasp(block)
+        robot.place_at(x + (2 * i - 1) * offset, y)

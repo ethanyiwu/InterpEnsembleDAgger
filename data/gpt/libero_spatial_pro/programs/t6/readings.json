@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "Nearest in 3D",
+   "reading": "Pick the black object categorized as a bowl whose center has the smallest three-dimensional Euclidean distance to the cookie box's center, and place it centered over the plate with its base touching the plate's top."
+  },
+  {
+   "name": "Nearest across the table",
+   "reading": "Pick the black object categorized as a bowl whose center has the smallest Euclidean distance to the cookie box's center in the horizontal x\u2013y plane, and place it centered on the plate."
+  },
+  {
+   "name": "Nearest surfaces",
+   "reading": "Pick the black object categorized as a bowl with the smallest three-dimensional distance between its bounding box and the cookie box's bounding box, and place it centered on the plate."
+  },
+  {
+   "name": "Beside on the same surface",
+   "reading": "Among black objects categorized as bowls that share the cookie box's supporting surface and have nonoverlapping horizontal footprints with it, pick the one with the smallest gap between those footprints and place it centered on the plate."
+  },
+  {
+   "name": "Bowl as a descriptive class",
+   "reading": "Treat any black bowl-shaped vessel, including a black ramekin regardless of its category label, as a black bowl, select the one nearest the cookie box by three-dimensional center distance, and place it centered on the plate."
+  },
+  {
+   "name": "Anywhere fully supported",
+   "reading": "Pick the black object categorized as a bowl nearest the cookie box by three-dimensional center distance, and place it at the horizontally closest position to its starting location where its entire footprint fits on the plate and its base rests on the plate."
+  }
+ ],
+ "raw": "(from the new-prompt check, 2026-12-10)"
+}

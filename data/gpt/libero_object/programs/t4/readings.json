@@ -1,0 +1,21 @@
+{
+ "readings": [
+  {
+   "name": "Usual refrigerator storage",
+   "reading": "Pick up items normally stored in a refrigerator, such as cream cheese, butter, milk, and refrigerated orange juice, and place them inside the basket."
+  },
+  {
+   "name": "Refrigeration required now",
+   "reading": "Pick up only items requiring refrigeration in their current packaging and opened state, excluding unopened shelf-stable products, and place them inside the basket."
+  },
+  {
+   "name": "Refrigeration after opening",
+   "reading": "Pick up items requiring refrigeration either now or after opening, including canned soup and tomato sauce whose leftovers need refrigeration, and place them inside the basket."
+  },
+  {
+   "name": "Customary or optional chilling",
+   "reading": "Pick up items commonly refrigerated for preservation or preferred serving temperature, including shelf-stable drinks typically served cold, and place them inside the basket."
+  }
+ ],
+ "raw": "[\n  {\n    \"name\": \"Usual refrigerator storage\",\n    \"reading\": \"Pick up items normally stored in a refrigerator, such as cream cheese, butter, milk, and refrigerated orange juice, and place them inside the basket.\"\n  },\n  {\n    \"name\": \"Refrigeration required now\",\n    \"reading\": \"Pick up only items requiring refrigeration in their current packaging and opened state, excluding unopened shelf-stable products, and place them inside the basket.\"\n  },\n  {\n    \"name\": \"Refrigeration after opening\",\n    \"reading\": \"Pick up items requiring refrigeration either now or after opening, including canned soup and tomato sauce whose leftovers need refrigeration, and place them inside the basket.\"\n  },\n  {\n    \"name\": \"Customary or optional chilling\",\n    \"reading\": \"Pick up items commonly refrigerated for preservation or preferred serving temperature, including shelf-stable drinks typically served cold, and place them inside the basket.\"\n  }\n]"
+}

@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "Robot-depth order",
+   "reading": "Among black bowls, pick the bowl with median robot-frame x and stack it centered on the bowl with greatest x, treating forward as toward the back of the table."
+  },
+  {
+   "name": "Viewer-depth order",
+   "reading": "Among black bowls, pick the bowl with median depth along the viewer\u2019s viewing direction and stack it centered on the bowl farthest away along that direction."
+  },
+  {
+   "name": "Lateral middle",
+   "reading": "Among black bowls, pick the bowl with median robot-frame y and stack it centered on the bowl with greatest robot-frame x."
+  },
+  {
+   "name": "Geometric middle",
+   "reading": "Among black bowls, pick the bowl whose tabletop center is nearest their centroid in Euclidean distance and stack it centered on the bowl with greatest robot-frame x."
+  },
+  {
+   "name": "Cabinet-relative order",
+   "reading": "Among black bowls, pick the bowl with median perpendicular distance from the cabinet\u2019s front plane and stack it centered on the bowl nearest that plane, treating the cabinet side as the back."
+  },
+  {
+   "name": "Positions among all bowls",
+   "reading": "Determine the median-x and greatest-x bowls among all bowls regardless of color, require both selected bowls to be black, and stack the median-x bowl centered on the greatest-x bowl."
+  }
+ ],
+ "raw": "(from the new-prompt check, 2026-12-10)"
+}

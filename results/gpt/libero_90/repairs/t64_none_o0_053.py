@@ -1,0 +1,16 @@
+def program(robot):
+    bowls = sorted((o for o in robot.objects() if o.category == "bowl"),
+                   key=lambda o: o.pos[1])
+    right, left = bowls[0], bowls[-1]
+    tray = next(o for o in robot.objects() if o.category == "tray")
+    right_pos = right.pos
+
+    robot.grasp(left)
+    robot.place_on(tray)
+
+    bowls = sorted((o for o in robot.objects() if o.category == "bowl"),
+                   key=lambda o: math.dist(o.pos, right_pos))
+    right = bowls[0]
+    left = min(bowls[1:], key=lambda o: math.dist(o.pos[:2], tray.pos[:2]))
+    robot.grasp(right)
+    robot.place_on(left)

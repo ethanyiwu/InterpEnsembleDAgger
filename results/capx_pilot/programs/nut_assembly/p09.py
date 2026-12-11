@@ -1,0 +1,44 @@
+import numpy as np
+from scipy.spatial.transform import Rotation
+
+def rotation_from_wxyz(quaternion):
+    q = np.asarray(quaternion, dtype=float)
+    return Rotation.from_quat(q[[1, 2, 3, 0]])
+
+def quaternion_wxyz(rotation):
+    return rotation.as_quat()[[3, 0, 1, 2]]
+
+nut_position, nut_quaternion = get_object_pose(
+    "white hollow center of the brown square nut"
+)
+block_position, block_quaternion = get_object_pose("brown square block")
+grasp_position, grasp_quaternion = sample_grasp_pose(
+    "extruded handle of the brown square nut"
+)
+
+nut_position = np.asarray(nut_position, dtype=float)
+block_position = np.asarray(block_position, dtype=float)
+grasp_position = np.asarray(grasp_position, dtype=float)
+
+nut_rotation = rotation_from_wxyz(nut_quaternion)
+block_rotation = rotation_from_wxyz(block_quaternion)
+grasp_rotation = rotation_from_wxyz(grasp_quaternion)
+
+# Preserve the rigid transform from the nut center to the handle grasp.
+relative_position = nut_rotation.inv().apply(grasp_position - nut_position)
+relative_rotation = nut_rotation.inv() * grasp_rotation
+
+insertion_position = block_position + block_rotation.apply(relative_position)
+insertion_quaternion = quaternion_wxyz(block_rotation * relative_rotation)
+clearance = np.array([0.0, 0.0, 0.15])
+
+open_gripper()
+goto_pose(grasp_position, grasp_quaternion, z_approach=0.10)
+close_gripper()
+goto_pose(grasp_position + clearance, grasp_quaternion)
+
+goto_pose(insertion_position + clearance, insertion_quaternion)
+goto_pose(insertion_position, insertion_quaternion, z_approach=0.05)
+open_gripper()
+goto_pose(insertion_position + clearance, insertion_quaternion)
+goto_home_joint_position()

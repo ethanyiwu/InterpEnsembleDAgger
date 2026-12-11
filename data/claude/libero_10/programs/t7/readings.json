@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "exact-description-match",
+   "reading": "Pick the single object whose description matches 'alphabet soup' (e.g. 'alphabet soup can') and the single object whose description matches 'cream cheese box', and place each inside the basket."
+  },
+  {
+   "name": "category-based-cream-cheese",
+   "reading": "Pick the alphabet soup object by description, and pick the cream cheese item by category=cream_cheese regardless of whether its description says 'box', placing both in the basket."
+  },
+  {
+   "name": "all-matching-instances",
+   "reading": "Pick every object whose description matches 'alphabet soup' and every object matching 'cream cheese' (if multiple exist), and place all of them in the basket."
+  },
+  {
+   "name": "nearest-instance-to-basket",
+   "reading": "If several objects match each name, pick for each the instance closest to the basket (Euclidean distance between centers) and place those two in the basket."
+  },
+  {
+   "name": "nearest-instance-to-gripper",
+   "reading": "If several objects match each name, pick for each the instance closest to the robot/origin (horizontal distance) and place those two in the basket."
+  },
+  {
+   "name": "loose-can-match",
+   "reading": "Treat 'alphabet soup' as any soup can (category=can whose description contains 'soup'), picking that plus the cream cheese box and placing both in the basket."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"exact-description-match\", \"reading\": \"Pick the single object whose description matches 'alphabet soup' (e.g. 'alphabet soup can') and the single object whose description matches 'cream cheese box', and place each inside the basket.\"},\n  {\"name\": \"category-based-cream-cheese\", \"reading\": \"Pick the alphabet soup object by description, and pick the cream cheese item by category=cream_cheese regardless of whether its description says 'box', placing both in the basket.\"},\n  {\"name\": \"all-matching-instances\", \"reading\": \"Pick every object whose description matches 'alphabet soup' and every object matching 'cream cheese' (if multiple exist), and place all of them in the basket.\"},\n  {\"name\": \"nearest-instance-to-basket\", \"reading\": \"If several objects match each name, pick for each the instance closest to the basket (Euclidean distance between centers) and place those two in the basket.\"},\n  {\"name\": \"nearest-instance-to-gripper\", \"reading\": \"If several objects match each name, pick for each the instance closest to the robot/origin (horizontal distance) and place those two in the basket.\"},\n  {\"name\": \"loose-can-match\", \"reading\": \"Treat 'alphabet soup' as any soup can (category=can whose description contains 'soup'), picking that plus the cream cheese box and placing both in the basket.\"}\n]\n```\n"
+}

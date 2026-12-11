@@ -1,0 +1,17 @@
+{
+ "readings": [
+  {
+   "name": "Basic warm colors",
+   "reading": "Pick up every object categorized as a block whose color is red, orange, or yellow, and place it inside the gray bowl."
+  },
+  {
+   "name": "Include pink",
+   "reading": "Pick up every object categorized as a block whose color is red, orange, yellow, pink, or coral, and place it inside the gray bowl."
+  },
+  {
+   "name": "Include warm earth tones",
+   "reading": "Pick up every object categorized as a block whose color is red, orange, yellow, pink, coral, brown, tan, or gold, and place it inside the gray bowl."
+  }
+ ],
+ "raw": "[\n  {\n    \"name\": \"Basic warm colors\",\n    \"reading\": \"Pick up every object categorized as a block whose color is red, orange, or yellow, and place it inside the gray bowl.\"\n  },\n  {\n    \"name\": \"Include pink\",\n    \"reading\": \"Pick up every object categorized as a block whose color is red, orange, yellow, pink, or coral, and place it inside the gray bowl.\"\n  },\n  {\n    \"name\": \"Include warm earth tones\",\n    \"reading\": \"Pick up every object categorized as a block whose color is red, orange, yellow, pink, coral, brown, tan, or gold, and place it inside the gray bowl.\"\n  }\n]"
+}

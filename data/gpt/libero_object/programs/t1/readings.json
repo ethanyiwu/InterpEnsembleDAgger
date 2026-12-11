@@ -1,0 +1,21 @@
+{
+ "readings": [
+  {
+   "name": "Culinary sauces",
+   "reading": "Move every object containing a prepared culinary sauce, including tomato sauce but excluding soup, drinks, butter, and cream cheese, into the designated basket with its full horizontal footprint inside the opening, allowing its top to protrude."
+  },
+  {
+   "name": "Sauces and spreads",
+   "reading": "Treat sauces broadly as condiments and spreads, including butter and cream cheese, and move every matching object into the designated basket with its full horizontal footprint inside the opening."
+  },
+  {
+   "name": "Center containment",
+   "reading": "Move every object containing a prepared culinary sauce so that its bounding-box center lies inside the designated basket's interior volume, even if part of the object extends outside."
+  },
+  {
+   "name": "Complete containment",
+   "reading": "Move every object containing a prepared culinary sauce so that its entire bounding box lies inside the designated basket's interior volume."
+  }
+ ],
+ "raw": "[\n  {\n    \"name\": \"Culinary sauces\",\n    \"reading\": \"Move every object containing a prepared culinary sauce, including tomato sauce but excluding soup, drinks, butter, and cream cheese, into the designated basket with its full horizontal footprint inside the opening, allowing its top to protrude.\"\n  },\n  {\n    \"name\": \"Sauces and spreads\",\n    \"reading\": \"Treat sauces broadly as condiments and spreads, including butter and cream cheese, and move every matching object into the designated basket with its full horizontal footprint inside the opening.\"\n  },\n  {\n    \"name\": \"Center containment\",\n    \"reading\": \"Move every object containing a prepared culinary sauce so that its bounding-box center lies inside the designated basket's interior volume, even if part of the object extends outside.\"\n  },\n  {\n    \"name\": \"Complete containment\",\n    \"reading\": \"Move every object containing a prepared culinary sauce so that its entire bounding box lies inside the designated basket's interior volume.\"\n  }\n]"
+}

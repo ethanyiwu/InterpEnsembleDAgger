@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "robot-frame right",
+   "reading": "Pick the mug described as white and place it centered on the plate, then place the chocolate pudding box at a point offset in the robot's -y direction (its right) from the plate's center, beyond the plate's edge."
+  },
+  {
+   "name": "viewer-facing right",
+   "reading": "Place the white mug on the plate, then place the chocolate pudding box offset in the +y direction from the plate, treating 'right' as the right side from the perspective of a viewer facing the robot across the table."
+  },
+  {
+   "name": "right relative to plate's current pose after mug",
+   "reading": "Place the white mug on the plate, then place the pudding box to the right (-y) of the plate at a distance measured from the plate's bounding-box edge plus clearance for the mug's footprint so the pudding does not collide with the mug overhang."
+  },
+  {
+   "name": "loose right half-plane",
+   "reading": "Place the white mug on the plate, then place the pudding box anywhere with y less than the plate's center y (any forward/back offset allowed), rather than directly beside the plate at the same x."
+  },
+  {
+   "name": "pudding as any chocolate-pudding item",
+   "reading": "Place the white mug on the plate and move every object whose description matches 'chocolate pudding' (box, cup, or pack) to the robot's right of the plate, rather than only the single box."
+  },
+  {
+   "name": "whitest/lightest mug",
+   "reading": "If no mug is labeled exactly 'white', choose the mug whose description or color is closest to white and place it on the plate, then place the chocolate pudding box to the robot's right (-y) of the plate."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"robot-frame right\", \"reading\": \"Pick the mug described as white and place it centered on the plate, then place the chocolate pudding box at a point offset in the robot's -y direction (its right) from the plate's center, beyond the plate's edge.\"},\n  {\"name\": \"viewer-facing right\", \"reading\": \"Place the white mug on the plate, then place the chocolate pudding box offset in the +y direction from the plate, treating 'right' as the right side from the perspective of a viewer facing the robot across the table.\"},\n  {\"name\": \"right relative to plate's current pose after mug\", \"reading\": \"Place the white mug on the plate, then place the pudding box to the right (-y) of the plate at a distance measured from the plate's bounding-box edge plus clearance for the mug's footprint so the pudding does not collide with the mug overhang.\"},\n  {\"name\": \"loose right half-plane\", \"reading\": \"Place the white mug on the plate, then place the pudding box anywhere with y less than the plate's center y (any forward/back offset allowed), rather than directly beside the plate at the same x.\"},\n  {\"name\": \"pudding as any chocolate-pudding item\", \"reading\": \"Place the white mug on the plate and move every object whose description matches 'chocolate pudding' (box, cup, or pack) to the robot's right of the plate, rather than only the single box.\"},\n  {\"name\": \"whitest/lightest mug\", \"reading\": \"If no mug is labeled exactly 'white', choose the mug whose description or color is closest to white and place it on the plate, then place the chocolate pudding box to the robot's right (-y) of the plate.\"}\n]\n```\n"
+}

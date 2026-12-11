@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "Tabletop center",
+   "reading": "Pick the black object categorized as a bowl whose center is nearest the geometric center of the tabletop in horizontal Euclidean distance, and place it centered on and supported by the plate."
+  },
+  {
+   "name": "Robot-frame center",
+   "reading": "Pick the black object categorized as a bowl whose center is nearest the robot frame's horizontal origin, and place it centered on and supported by the plate."
+  },
+  {
+   "name": "Object-cluster center",
+   "reading": "Pick the black object categorized as a bowl whose center is nearest the horizontal centroid of all movable objects on the table, and place it centered on and supported by the plate."
+  },
+  {
+   "name": "Footprint proximity",
+   "reading": "Pick the black object categorized as a bowl whose horizontal bounding-box footprint has the smallest Euclidean distance to the tabletop's geometric center, and place it centered on and supported by the plate."
+  },
+  {
+   "name": "Broad bowl meaning",
+   "reading": "Treat any black bowl-shaped vessel, including a black ramekin, as a bowl, pick the one whose center is horizontally nearest the tabletop's geometric center, and place it centered on and supported by the plate."
+  },
+  {
+   "name": "Anywhere on the plate",
+   "reading": "Pick the black object categorized as a bowl whose center is horizontally nearest the tabletop's geometric center, and place it at any stable position supported by the plate with its entire base within the plate's boundary."
+  }
+ ],
+ "raw": "(from the new-prompt check, 2026-12-10)"
+}

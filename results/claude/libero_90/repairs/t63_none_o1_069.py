@@ -1,0 +1,124 @@
+def program(robot):
+    def bowls():
+        return [o for o in robot.objects() if o.category == "bowl"]
+
+    def tray():
+        return next(o for o in robot.objects() if o.category == "tray")
+
+    def dxy(p, q):
+        return math.hypot(p[0] - q[0], p[1] - q[1])
+
+    def d3(o, p):
+        return dxy(o.pos, p) + abs(o.pos[2] - p[2])
+
+    def rad(o):
+        return max(o.size[0], o.size[1]) / 2
+
+    def in_tray(o, t):
+        return (abs(o.pos[0] - t.pos[0]) < t.size[0] / 2 + 0.02 and
+                abs(o.pos[1] - t.pos[1]) < t.size[1] / 2 + 0.02)
+
+    bs = bowls()
+    if len(bs) < 2:
+        return
+    trk = {"l": max(bs, key=lambda o: o.pos[1]).pos,
+           "r": min(bs, key=lambda o: o.pos[1]).pos}
+    home_l = trk["l"]
+
+    def pair():
+        bs = bowls()
+        return min(((x, y) for x in bs for y in bs if x is not y),
+                   key=lambda p: d3(p[0], trk["r"]) + d3(p[1], trk["l"]))
+
+    def steer(tg):
+        hs = [o for o in robot.objects() if o.category not in ("bowl", "tray")]
+        if not hs:
+            return
+        h = min(hs, key=lambda o: dxy(o.pos, tg.pos))
+        others = [o for o in robot.objects() if o is not h and o is not tg]
+        d = rad(tg) + rad(h) + 0.03
+        cs = [(tg.pos[0] + d * math.cos(i * math.pi / 6), tg.pos[1] + d * math.sin(i * math.pi / 6))
+              for i in range(12)]
+        cs = [c for c in cs if abs(c[0]) < 0.25 and abs(c[1]) < 0.3] or cs
+        c = max(cs, key=lambda c: min(dxy(c, o.pos) - rad(o) for o in others))
+        try:
+            robot.grasp(h)
+            robot.place_at(c[0], c[1])
+        except Exception:
+            pass
+
+    def clear_tray(tg):
+        # tray sits right next to the bowl and blocks the grasp: move the tray away
+        t = tray()
+        others = [o for o in robot.objects() if o is not t]
+        cs = [(x * 0.025, y * 0.025) for x in range(-6, 7) for y in range(-8, 9)]
+        c = max(cs, key=lambda c: min(dxy(c, o.pos) - rad(o) for o in others))
+        try:
+            robot.grasp(t)
+            robot.place_at(c[0], c[1])
+        except Exception:
+            pass
+
+    def put(target, xy):
+        try:
+            robot.place_on(target)
+        except Exception:
+            robot.place_at(xy[0], xy[1])
+
+    wrong = False
+    fails = 0
+    tray_moved = False
+    for _ in range(15):
+        t = tray()
+        r, l = pair()
+        rin = in_tray(r, t)
+        stacked = dxy(l.pos, r.pos) < 0.08 and l.pos[2] > r.pos[2]
+        if rin and stacked:
+            return
+        want = "l" if (rin or in_tray(l, t) or stacked) else "r"
+        tg, ot = (l, r) if want == "l" else (r, l)
+        if fails >= 1 and not tray_moved:
+            if dxy(t.pos, tg.pos) < rad(t) + rad(tg) + 0.05:
+                clear_tray(tg)
+            tray_moved = True
+            fails = 0
+            continue
+        if fails >= 1 or wrong:
+            steer(tg)
+            wrong = False
+            fails = 0
+            r, l = pair()
+            tg, ot = (l, r) if want == "l" else (r, l)
+        pt, po = tg.pos, ot.pos
+        pre = [o.pos for o in bowls()]
+        try:
+            robot.grasp(tg)
+        except Exception:
+            fails += 1
+            continue
+        bs = bowls()
+        moved = [o for o in bs if min(d3(o, p) for p in pre) > 0.02]
+        try:
+            if len(moved) == 1:
+                s = next(o for o in bs if o is not moved[0])
+                if dxy(s.pos, po) > dxy(s.pos, pt):
+                    robot.place_at(po[0], po[1])
+                    wrong = True
+                    continue
+            t = tray()
+            if want == "r":
+                put(t, t.pos)
+            elif rin:
+                put(r, r.pos)
+            else:
+                robot.place_at(home_l[0], home_l[1])
+        except Exception:
+            pass
+        bs = bowls()
+        if all(min(d3(o, p) for p in pre) < 0.02 for o in bs):
+            fails += 1
+            continue
+        so = min(bs, key=lambda o: dxy(o.pos, po))
+        mo = next(o for o in bs if o is not so)
+        other = "l" if want == "r" else "r"
+        trk[other], trk[want] = so.pos, mo.pos

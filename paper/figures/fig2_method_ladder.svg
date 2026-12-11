@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="7in" height="4.1825in" viewBox="0 0 2000 1195"
+     role="img" aria-labelledby="figure-title figure-description"
+     font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1b2734">
+  <title id="figure-title">Ladder of the four compared methods</title>
+  <desc id="figure-description">
+    Three rows share one pipeline: program pool, rehearse, decide, act.
+    Naive DAgger runs program P on the robot and lets the LLM rewrite P
+    after a failure. EnsembleDAgger adds ten sampled programs, replays them
+    before acting, queries the expert when the plans disagree, and also
+    stores failures as negative labels.
+    AskFirst asks the user once, before deployment, to pick one of the listed
+    interpretations, and deploys that program alone.
+    InterpEnsembleDAgger adds one program per interpretation of the instruction to
+    the same pool, so the programs disagree exactly where the instruction
+    is ambiguous.
+  </desc>
+  <defs>
+    <marker id="arrow-ink" viewBox="0 0 12 12" markerWidth="12" markerHeight="12"
+            markerUnits="userSpaceOnUse" refX="12" refY="6" orient="auto">
+      <path d="M0 0.5 L12 6 L0 11.5 Z" fill="#243545"/>
+    </marker>
+    <marker id="arrow-old" viewBox="0 0 12 12" markerWidth="12" markerHeight="12"
+            markerUnits="userSpaceOnUse" refX="12" refY="6" orient="auto">
+      <path d="M0 0.5 L12 6 L0 11.5 Z" fill="#8a95a1"/>
+    </marker>
+    <marker id="arrow-brown" viewBox="0 0 12 12" markerWidth="12" markerHeight="12"
+            markerUnits="userSpaceOnUse" refX="12" refY="6" orient="auto">
+      <path d="M0 0.5 L12 6 L0 11.5 Z" fill="#eb6834"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 12 12" markerWidth="12" markerHeight="12"
+            markerUnits="userSpaceOnUse" refX="12" refY="6" orient="auto">
+      <path d="M0 0.5 L12 6 L0 11.5 Z" fill="#1baf7a"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 12 12" markerWidth="12" markerHeight="12"
+            markerUnits="userSpaceOnUse" refX="12" refY="6" orient="auto">
+      <path d="M0 0.5 L12 6 L0 11.5 Z" fill="#eda100"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 12 12" markerWidth="12" markerHeight="12"
+            markerUnits="userSpaceOnUse" refX="12" refY="6" orient="auto">
+      <path d="M0 0.5 L12 6 L0 11.5 Z" fill="#2a78d6"/>
+    </marker>
+  </defs>
+  <rect width="2000" height="1195" fill="#fdfdfd"/>
+  <g font-size="22" fill="#435466" text-anchor="middle" letter-spacing="0.5">
+    <text x="455" y="52" font-size="22" fill="#435466" text-anchor="middle">Program pool</text>
+    <text x="805" y="52" font-size="22" fill="#435466" text-anchor="middle">Rehearse</text>
+    <text x="1120" y="52" font-size="22" fill="#435466" text-anchor="middle">Decide</text>
+    <text x="1475" y="52" font-size="22" fill="#435466" text-anchor="middle">Act</text>
+  </g>
+  <path d="M310 66 H1670" stroke="#c9d1d9" stroke-width="1.5"/>
+  <path d="M30 355 H1970" stroke="#d9dfe5" stroke-width="1.5"/>
+  <path d="M30 630 H1970" stroke="#d9dfe5" stroke-width="1.5"/>
+  <path d="M30 905 H1970" stroke="#d9dfe5" stroke-width="1.5"/>
+  <g>
+    <text x="30" y="142" font-size="30" fill="#b4461b" font-weight="700">Naive DAgger</text>
+    <text x="30" y="174" font-size="24" fill="#b4461b">learns after failing</text>
+    <rect x="310" y="100" width="290" height="100" rx="10" fill="#fdfdfd" stroke="#eb6834" stroke-width="2.6"/>
+    <rect x="1280" y="118" width="170" height="64" rx="10" fill="#fdfdfd" stroke="#eb6834" stroke-width="2.6"/>
+    <rect x="1500" y="118" width="170" height="64" rx="10" fill="#fdfdfd" stroke="#eb6834" stroke-width="2.6"/>
+    <rect x="970" y="222" width="300" height="86" rx="10" fill="#fdfdfd" stroke="#eb6834" stroke-width="2.6"/>
+    <path d="M600 150 H1280" fill="none" stroke="#eb6834" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#arrow-brown)"/>
+    <path d="M1450 150 H1500" fill="none" stroke="#eb6834" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#arrow-brown)"/>
+    <path d="M1585 182 V265 H1270" fill="none" stroke="#eb6834" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="9 7" stroke-linecap="round" marker-end="url(#arrow-brown)"/>
+    <path d="M970 265 H628 V186 H600" fill="none" stroke="#eb6834" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="9 7" stroke-linecap="round" marker-end="url(#arrow-brown)"/>
+    <text x="455" y="160" font-size="30" fill="#b4461b" text-anchor="middle"><tspan font-style="italic">P</tspan></text>
+    <text x="1365" y="159" font-size="24" fill="#b4461b" font-weight="700" text-anchor="middle">Robot acts</text>
+    <text x="1585" y="159" font-size="24" fill="#b4461b" font-weight="700" text-anchor="middle">Environment</text>
+    <text x="1120" y="260" font-size="22" fill="#b4461b" text-anchor="middle">LLM rewrites <tspan font-style="italic">P</tspan></text>
+    <text x="1120" y="287" font-size="22" fill="#b4461b" text-anchor="middle">from the failure report</text>
+    <text x="1597" y="230" font-size="20" fill="#b4461b">on failure</text>
+    <text x="1710" y="146" font-size="22" fill="#435466">never queries; learns</text>
+    <text x="1710" y="174" font-size="22" fill="#435466">only from failures</text>
+  </g>
+  <g>
+    <text x="30" y="417" font-size="30" fill="#127a55" font-weight="700">EnsembleDAgger</text>
+    <text x="30" y="449" font-size="24" fill="#127a55">+ query before acting</text>
+    <rect x="310" y="375" width="290" height="100" rx="10" fill="#fdfdfd" stroke="#8a95a1" stroke-width="2.6"/>
+    <rect x="665" y="393" width="280" height="64" rx="10" fill="#fdfdfd" stroke="#1baf7a" stroke-width="2.6"/>
+    <rect x="1025" y="393" width="190" height="64" rx="10" fill="#fdfdfd" stroke="#1baf7a" stroke-width="2.6"/>
+    <rect x="1280" y="393" width="170" height="64" rx="10" fill="#fdfdfd" stroke="#8a95a1" stroke-width="2.6"/>
+    <rect x="1500" y="393" width="170" height="64" rx="10" fill="#fdfdfd" stroke="#8a95a1" stroke-width="2.6"/>
+    <rect x="995" y="497" width="250" height="86" rx="10" fill="#fdfdfd" stroke="#1baf7a" stroke-width="2.6"/>
+    <rect x="655" y="497" width="300" height="86" rx="10" fill="#fdfdfd" stroke="#1baf7a" stroke-width="2.6"/>
+    <path d="M600 419 H665" fill="none" stroke="#1baf7a" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#arrow-green)"/>
+    <path d="M945 425 H1025" fill="none" stroke="#1baf7a" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#arrow-green)"/>
+    <path d="M1215 425 H1280" fill="none" stroke="#1baf7a" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#arrow-green)"/>
+    <path d="M1450 425 H1500" fill="none" stroke="#8a95a1" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#arrow-old)"/>
+    <path d="M1120 457 V497" fill="none" stroke="#1baf7a" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#arrow-green)"/>
+    <path d="M995 540 H955" fill="none" stroke="#1baf7a" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#arrow-green)"/>
+    <path d="M655 540 H628 V461 H600" fill="none" stroke="#1baf7a" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="9 7" stroke-linecap="round" marker-end="url(#arrow-green)"/>
+    <path d="M1245 540 H1365 V457" fill="none" stroke="#1baf7a" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#arrow-green)"/>
+    <path d="M1585 457 V605 H805 V583" fill="none" stroke="#8a95a1" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="9 7" stroke-linecap="round" marker-end="url(#arrow-old)"/>
+    <text x="1597" y="505" font-size="20" fill="#4b5a69">on failure</text>
+    <text x="1377" y="505" font-size="20" fill="#127a55">expert plan</text>
+    <text x="1247.5" y="413" font-size="20" fill="#127a55" text-anchor="middle">yes</text>
+    <text x="1142" y="485" font-size="20" fill="#127a55">no</text>
+    <text x="805" y="434" font-size="24" fill="#127a55" font-weight="700" text-anchor="middle">Replay all programs</text>
+    <text x="805" y="483" font-size="20" fill="#127a55" text-anchor="middle">no robot motion, milliseconds</text>
+    <text x="1120" y="434" font-size="24" fill="#127a55" font-weight="700" text-anchor="middle">Plans agree?</text>
+    <text x="1365" y="434" font-size="24" fill="#4b5a69" font-weight="700" text-anchor="middle">Robot acts</text>
+    <text x="1585" y="434" font-size="24" fill="#4b5a69" font-weight="700" text-anchor="middle">Environment</text>
+    <text x="1120" y="549" font-size="24" fill="#127a55" font-weight="700" text-anchor="middle">Query the expert</text>
+    <text x="805" y="519" font-size="22" fill="#127a55" font-weight="700" text-anchor="middle">Store label or failure</text>
+    <text x="805" y="544" font-size="22" fill="#127a55" text-anchor="middle">drop programs that</text>
+    <text x="805" y="569" font-size="22" fill="#127a55" text-anchor="middle">contradict them</text>
+    <text x="455" y="435" font-size="28" fill="#127a55" text-anchor="middle"><tspan fill="#4b5a69"><tspan font-style="italic">P</tspan></tspan> + <tspan font-style="italic">S</tspan><tspan font-size="20" dy="7">1</tspan><tspan dy="-7">…</tspan><tspan font-style="italic">S</tspan><tspan font-size="20" dy="7">10</tspan></text>
+    <text x="455" y="503" font-size="22" fill="#127a55" text-anchor="middle">5 samples + 5 rewrites of P</text>
+    <text x="1710" y="421" font-size="22" fill="#435466">a shared error is caught</text>
+    <text x="1710" y="449" font-size="22" fill="#435466">only after it fails</text>
+  </g>
+  <g>
+    <text x="30" y="692" font-size="30" fill="#8a5d00" font-weight="700">AskFirst</text>
+    <text x="30" y="724" font-size="24" fill="#8a5d00">asks once, up front</text>
+    <rect x="310" y="650" width="290" height="100" rx="10" fill="#fdfdfd" stroke="#eda100" stroke-width="2.6"/>
+    <rect x="665" y="668" width="280" height="64" rx="10" fill="#fdfdfd" stroke="#eda100" stroke-width="2.6"/>
+    <rect x="1280" y="668" width="170" height="64" rx="10" fill="#fdfdfd" stroke="#8a95a1" stroke-width="2.6"/>
+    <rect x="1500" y="668" width="170" height="64" rx="10" fill="#fdfdfd" stroke="#8a95a1" stroke-width="2.6"/>
+    <rect x="970" y="772" width="300" height="86" rx="10" fill="#fdfdfd" stroke="#eda100" stroke-width="2.6"/>
+    <path d="M600 700 H665" fill="none" stroke="#eda100" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#arrow-gold)"/>
+    <path d="M945 700 H1280" fill="none" stroke="#eda100" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#arrow-gold)"/>
+    <path d="M1450 700 H1500" fill="none" stroke="#8a95a1" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#arrow-old)"/>
+    <path d="M1585 732 V815 H1270" fill="none" stroke="#8a95a1" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="9 7" stroke-linecap="round" marker-end="url(#arrow-old)"/>
+    <path d="M970 815 H628 V736 H600" fill="none" stroke="#eda100" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="9 7" stroke-linecap="round" marker-end="url(#arrow-gold)"/>
+    <text x="455" y="692" font-size="28" fill="#4b5a69" text-anchor="middle"><tspan font-style="italic">I</tspan><tspan font-size="20" dy="7">1</tspan><tspan dy="-7">…</tspan><tspan font-style="italic">I</tspan><tspan font-size="20" dy="7" font-style="italic">k</tspan></text>
+    <text x="455" y="730" font-size="26" fill="#8a5d00" font-weight="700" text-anchor="middle">user picks <tspan font-style="italic">I</tspan><tspan font-size="20" dy="-10">*</tspan></text>
+    <text x="455" y="778" font-size="22" fill="#8a5d00" text-anchor="middle">one query per task,</text>
+    <text x="455" y="804" font-size="22" fill="#8a5d00" text-anchor="middle">before deployment</text>
+    <text x="805" y="709" font-size="24" fill="#8a5d00" font-weight="700" text-anchor="middle">Run <tspan font-style="italic">I</tspan><tspan font-size="18" dy="-10">*</tspan><tspan dy="10"> only</tspan></text>
+    <text x="1365" y="709" font-size="24" fill="#4b5a69" font-weight="700" text-anchor="middle">Robot acts</text>
+    <text x="1585" y="709" font-size="24" fill="#4b5a69" font-weight="700" text-anchor="middle">Environment</text>
+    <text x="1120" y="810" font-size="22" fill="#8a5d00" text-anchor="middle">Store the failure;</text>
+    <text x="1120" y="837" font-size="22" fill="#8a5d00" text-anchor="middle">LLM writes a new program</text>
+    <text x="1597" y="780" font-size="20" fill="#4b5a69">on failure</text>
+    <text x="1710" y="696" font-size="22" fill="#435466">one interpretation must</text>
+    <text x="1710" y="724" font-size="22" fill="#435466">serve every scene</text>
+  </g>
+  <g>
+    <text x="30" y="955" font-size="30" fill="#1d5aa6" font-weight="700">InterpEnsemble</text>
+    <text x="30" y="989" font-size="30" fill="#1d5aa6" font-weight="700">DAgger</text>
+    <text x="30" y="1025" font-size="24" fill="#1d5aa6">+ one program</text>
+    <text x="30" y="1053" font-size="24" fill="#1d5aa6">per interpretation</text>
+    <rect x="310" y="925" width="290" height="100" rx="10" fill="#fdfdfd" stroke="#8a95a1" stroke-width="2.6"/>
+    <rect x="665" y="943" width="280" height="64" rx="10" fill="#fdfdfd" stroke="#8a95a1" stroke-width="2.6"/>
+    <rect x="1025" y="943" width="190" height="64" rx="10" fill="#fdfdfd" stroke="#8a95a1" stroke-width="2.6"/>
+    <rect x="1280" y="943" width="170" height="64" rx="10" fill="#fdfdfd" stroke="#8a95a1" stroke-width="2.6"/>
+    <rect x="1500" y="943" width="170" height="64" rx="10" fill="#fdfdfd" stroke="#8a95a1" stroke-width="2.6"/>
+    <rect x="995" y="1047" width="250" height="86" rx="10" fill="#fdfdfd" stroke="#8a95a1" stroke-width="2.6"/>
+    <rect x="655" y="1047" width="300" height="86" rx="10" fill="#fdfdfd" stroke="#8a95a1" stroke-width="2.6"/>
+    <path d="M600 969 H665" fill="none" stroke="#8a95a1" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#arrow-old)"/>
+    <path d="M945 975 H1025" fill="none" stroke="#8a95a1" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#arrow-old)"/>
+    <path d="M1215 975 H1280" fill="none" stroke="#8a95a1" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#arrow-old)"/>
+    <path d="M1450 975 H1500" fill="none" stroke="#8a95a1" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#arrow-old)"/>
+    <path d="M1120 1007 V1047" fill="none" stroke="#8a95a1" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#arrow-old)"/>
+    <path d="M995 1090 H955" fill="none" stroke="#8a95a1" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#arrow-old)"/>
+    <path d="M655 1090 H628 V1011 H600" fill="none" stroke="#8a95a1" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="9 7" stroke-linecap="round" marker-end="url(#arrow-old)"/>
+    <path d="M1245 1090 H1365 V1007" fill="none" stroke="#8a95a1" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#arrow-old)"/>
+    <path d="M1585 1007 V1155 H805 V1133" fill="none" stroke="#8a95a1" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="9 7" stroke-linecap="round" marker-end="url(#arrow-old)"/>
+    <text x="1597" y="1055" font-size="20" fill="#4b5a69">on failure</text>
+    <text x="1377" y="1055" font-size="20" fill="#4b5a69">expert plan</text>
+    <text x="1247.5" y="963" font-size="20" fill="#4b5a69" text-anchor="middle">yes</text>
+    <text x="1142" y="1035" font-size="20" fill="#4b5a69">no</text>
+    <text x="805" y="984" font-size="24" fill="#4b5a69" font-weight="700" text-anchor="middle">Replay all programs</text>
+    <text x="805" y="1033" font-size="20" fill="#4b5a69" text-anchor="middle">no robot motion, milliseconds</text>
+    <text x="1120" y="984" font-size="24" fill="#4b5a69" font-weight="700" text-anchor="middle">Plans agree?</text>
+    <text x="1365" y="984" font-size="24" fill="#4b5a69" font-weight="700" text-anchor="middle">Robot acts</text>
+    <text x="1585" y="984" font-size="24" fill="#4b5a69" font-weight="700" text-anchor="middle">Environment</text>
+    <text x="1120" y="1099" font-size="24" fill="#4b5a69" font-weight="700" text-anchor="middle">Query the expert</text>
+    <text x="805" y="1069" font-size="22" fill="#4b5a69" font-weight="700" text-anchor="middle">Store label or failure</text>
+    <text x="805" y="1094" font-size="22" fill="#4b5a69" text-anchor="middle">drop programs that</text>
+    <text x="805" y="1119" font-size="22" fill="#4b5a69" text-anchor="middle">contradict them</text>
+    <text x="455" y="967" font-size="28" fill="#4b5a69" text-anchor="middle"><tspan font-style="italic">P</tspan> + <tspan font-style="italic">S</tspan><tspan font-size="20" dy="7">1</tspan><tspan dy="-7">…</tspan><tspan font-style="italic">S</tspan><tspan font-size="20" dy="7">10</tspan></text>
+    <text x="455" y="1005" font-size="28" fill="#1d5aa6" font-weight="700" text-anchor="middle">+ <tspan font-style="italic">I</tspan><tspan font-size="20" dy="7">1</tspan><tspan dy="-7">…</tspan><tspan font-style="italic">I</tspan><tspan font-size="20" dy="7" font-style="italic">k</tspan></text>
+    <text x="455" y="1053" font-size="22" fill="#1d5aa6" text-anchor="middle">LLM lists interpretations,</text>
+    <text x="455" y="1079" font-size="22" fill="#1d5aa6" text-anchor="middle">one program each, <tspan font-style="italic">k</tspan> ≤ 6</text>
+    <text x="1710" y="971" font-size="22" fill="#435466">interpretations disagree</text>
+    <text x="1710" y="999" font-size="22" fill="#435466">before the first failure</text>
+  </g>
+</svg>

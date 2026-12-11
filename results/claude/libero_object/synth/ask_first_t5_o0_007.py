@@ -1,0 +1,16 @@
+def program(robot):
+    keys = ("milk", "cream cheese", "butter", "yogurt", "juice", "egg",
+            "dressing", "ketchup", "mayo", "cheese")
+    objs = robot.objects()
+    basket = next(o for o in objs if o.category == "basket")
+    items = [o for o in objs
+             if o.category != "basket"
+             and any(k in o.description.lower() for k in keys)]
+    for o in items:
+        for _ in range(3):
+            try:
+                robot.grasp(o)
+                robot.place_on(basket)
+                break
+            except PrimitiveError:
+                pass

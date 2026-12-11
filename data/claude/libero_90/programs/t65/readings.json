@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "robot-frame leftmost plate",
+   "reading": "Pick the object described exactly as 'red mug' and place it on the plate with the largest y coordinate (most to the robot's left)."
+  },
+  {
+   "name": "viewer-facing-robot frame",
+   "reading": "Pick the red mug and place it on the plate with the smallest y coordinate, treating 'left' from the perspective of a person standing across the table facing the robot."
+  },
+  {
+   "name": "left relative to the mug",
+   "reading": "Pick the red mug and place it on the plate that lies at greater y than the red mug, choosing the closest such plate if more than one qualifies."
+  },
+  {
+   "name": "left of scene center",
+   "reading": "Pick the red mug and place it on the plate on the positive-y side of the centroid of all objects, choosing the one farthest left if several qualify."
+  },
+  {
+   "name": "any red-containing mug",
+   "reading": "Treat 'red mug' as any mug whose description mentions red, including multicolored ones, choose the one that is most predominantly red, and place it on the plate with the largest y coordinate."
+  },
+  {
+   "name": "angular left from robot base",
+   "reading": "Pick the red mug and place it on the plate with the largest bearing angle atan2(y, x) measured from the robot base, rather than the largest raw y value."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"robot-frame leftmost plate\", \"reading\": \"Pick the object described exactly as 'red mug' and place it on the plate with the largest y coordinate (most to the robot's left).\"},\n  {\"name\": \"viewer-facing-robot frame\", \"reading\": \"Pick the red mug and place it on the plate with the smallest y coordinate, treating 'left' from the perspective of a person standing across the table facing the robot.\"},\n  {\"name\": \"left relative to the mug\", \"reading\": \"Pick the red mug and place it on the plate that lies at greater y than the red mug, choosing the closest such plate if more than one qualifies.\"},\n  {\"name\": \"left of scene center\", \"reading\": \"Pick the red mug and place it on the plate on the positive-y side of the centroid of all objects, choosing the one farthest left if several qualify.\"},\n  {\"name\": \"any red-containing mug\", \"reading\": \"Treat 'red mug' as any mug whose description mentions red, including multicolored ones, choose the one that is most predominantly red, and place it on the plate with the largest y coordinate.\"},\n  {\"name\": \"angular left from robot base\", \"reading\": \"Pick the red mug and place it on the plate with the largest bearing angle atan2(y, x) measured from the robot base, rather than the largest raw y value.\"}\n]\n```\n"
+}

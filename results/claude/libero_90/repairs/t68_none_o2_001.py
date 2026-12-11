@@ -1,0 +1,12 @@
+def program(robot):
+    def find_mug():
+        return next(o for o in robot.objects() if o.category == "mug" and "yellow" in o.description and "white" in o.description)
+    mug = find_mug()
+    plate = max((o for o in robot.objects() if o.category == "plate"), key=lambda o: o.pos[1])
+    for _ in range(3):
+        try:
+            robot.grasp(mug)
+            break
+        except PrimitiveError:
+            mug = find_mug()
+    robot.place_on(plate)

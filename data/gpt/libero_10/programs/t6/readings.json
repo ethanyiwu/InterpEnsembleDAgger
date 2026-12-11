@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "Robot frame, edge separation",
+   "reading": "Pick the white mug and chocolate-pudding box, place the mug upright at the plate\u2019s center with its base supported by the plate, and place the box entirely beyond the plate\u2019s negative-y edge."
+  },
+  {
+   "name": "Observer-relative right",
+   "reading": "Place the white mug upright at the plate\u2019s center and the chocolate-pudding box entirely to the right of the plate as seen by the human observer or scene camera."
+  },
+  {
+   "name": "Center-based right",
+   "reading": "Place the white mug upright at the plate\u2019s center and place the chocolate-pudding box wherever its center has a smaller y-coordinate than the plate\u2019s center, allowing their horizontal footprints to overlap."
+  },
+  {
+   "name": "Immediately beside",
+   "reading": "Place the white mug upright at the plate\u2019s center and place the chocolate-pudding box beside the plate on its negative-y side, with a small clearance between their edges and matching x-coordinates for their centers."
+  },
+  {
+   "name": "Supported anywhere on plate",
+   "reading": "Place the white mug upright anywhere its base can rest stably on the plate, including off-center positions, and place the chocolate-pudding box entirely beyond the plate\u2019s negative-y edge."
+  },
+  {
+   "name": "Functional object matching",
+   "reading": "Select a white handled drinking cup even if categorized as a cup rather than a mug and a chocolate-pudding container even if categorized as food rather than a box, then center the cup on the plate and place the pudding container entirely beyond the plate\u2019s negative-y edge."
+  }
+ ],
+ "raw": "(from the new-prompt check, 2026-12-10)"
+}

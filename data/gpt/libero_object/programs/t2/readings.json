@@ -1,0 +1,25 @@
+{
+ "readings": [
+  {
+   "name": "Conventional dairy foods",
+   "reading": "Move all foods conventionally classified as animal-milk dairy products, including milk, cream cheese, and butter, into the basket so they rest inside it, allowing their tops to protrude."
+  },
+  {
+   "name": "Any dairy ingredient",
+   "reading": "Move every food containing an animal-milk ingredient, including mixed foods such as dairy-containing salad dressing, into the basket so it rests inside it."
+  },
+  {
+   "name": "Dairy and substitutes",
+   "reading": "Move all conventional dairy products and plant-based products marketed as their substitutes into the basket so they rest inside it."
+  },
+  {
+   "name": "Center containment",
+   "reading": "Move each conventional dairy product so its reported center lies within the basket's reported three-dimensional bounding box."
+  },
+  {
+   "name": "Complete containment",
+   "reading": "Move each conventional dairy product so its entire bounding box fits within the basket's usable interior below the rim."
+  }
+ ],
+ "raw": "[\n  {\n    \"name\": \"Conventional dairy foods\",\n    \"reading\": \"Move all foods conventionally classified as animal-milk dairy products, including milk, cream cheese, and butter, into the basket so they rest inside it, allowing their tops to protrude.\"\n  },\n  {\n    \"name\": \"Any dairy ingredient\",\n    \"reading\": \"Move every food containing an animal-milk ingredient, including mixed foods such as dairy-containing salad dressing, into the basket so it rests inside it.\"\n  },\n  {\n    \"name\": \"Dairy and substitutes\",\n    \"reading\": \"Move all conventional dairy products and plant-based products marketed as their substitutes into the basket so they rest inside it.\"\n  },\n  {\n    \"name\": \"Center containment\",\n    \"reading\": \"Move each conventional dairy product so its reported center lies within the basket's reported three-dimensional bounding box.\"\n  },\n  {\n    \"name\": \"Complete containment\",\n    \"reading\": \"Move each conventional dairy product so its entire bounding box fits within the basket's usable interior below the rim.\"\n  }\n]"
+}

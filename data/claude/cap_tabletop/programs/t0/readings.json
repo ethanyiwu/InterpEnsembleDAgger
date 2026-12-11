@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "classic warm hues",
+   "reading": "Pick every block whose color is red, orange, or yellow (including shades like pink-red, gold, amber) and place each in the gray bowl."
+  },
+  {
+   "name": "strict red-orange-yellow only",
+   "reading": "Pick only blocks named exactly red, orange, or yellow, excluding borderline colors like pink, magenta, brown, or gold, and place them in the gray bowl."
+  },
+  {
+   "name": "broad warm incl. pink/purple/brown",
+   "reading": "Pick blocks whose color is red, orange, yellow, pink, magenta, brown, or purple (any hue leaning toward red), and place them in the gray bowl."
+  },
+  {
+   "name": "hue-angle threshold",
+   "reading": "Map each block's color name to a hue angle and pick those with hue in roughly 0\u00b0\u201360\u00b0 or 330\u00b0\u2013360\u00b0, placing them in the gray bowl."
+  },
+  {
+   "name": "warmest single block",
+   "reading": "If interpreted as requiring only distinctly warm blocks, pick only the block(s) closest to red on the hue wheel (e.g., the single warmest present) and place them in the gray bowl."
+  },
+  {
+   "name": "warm-colored objects any category",
+   "reading": "Pick any non-bowl object (not just category=block) whose color is red, orange, or yellow and place it in the gray bowl."
+  }
+ ],
+ "raw": "[{\"name\": \"classic warm hues\", \"reading\": \"Pick every block whose color is red, orange, or yellow (including shades like pink-red, gold, amber) and place each in the gray bowl.\"}, {\"name\": \"strict red-orange-yellow only\", \"reading\": \"Pick only blocks named exactly red, orange, or yellow, excluding borderline colors like pink, magenta, brown, or gold, and place them in the gray bowl.\"}, {\"name\": \"broad warm incl. pink/purple/brown\", \"reading\": \"Pick blocks whose color is red, orange, yellow, pink, magenta, brown, or purple (any hue leaning toward red), and place them in the gray bowl.\"}, {\"name\": \"hue-angle threshold\", \"reading\": \"Map each block's color name to a hue angle and pick those with hue in roughly 0\u00b0\u201360\u00b0 or 330\u00b0\u2013360\u00b0, placing them in the gray bowl.\"}, {\"name\": \"warmest single block\", \"reading\": \"If interpreted as requiring only distinctly warm blocks, pick only the block(s) closest to red on the hue wheel (e.g., the single warmest present) and place them in the gray bowl.\"}, {\"name\": \"warm-colored objects any category\", \"reading\": \"Pick any non-bowl object (not just category=block) whose color is red, orange, or yellow and place it in the gray bowl.\"}]\n"
+}

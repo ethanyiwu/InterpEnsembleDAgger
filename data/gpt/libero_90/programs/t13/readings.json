@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "Forwardmost center",
+   "reading": "Among objects categorized as bowls and described as black, pick the one with the largest x coordinate and place it centered on top of the plate."
+  },
+  {
+   "name": "Viewer-facing front",
+   "reading": "Treat front as the side nearest a viewer looking along positive x, pick the black bowl with the smallest x coordinate, and place it centered on top of the plate."
+  },
+  {
+   "name": "Forwardmost boundary",
+   "reading": "Pick the black bowl whose bounding box has the largest forward extent, x plus half its x size, and place it centered on top of the plate."
+  },
+  {
+   "name": "Nearest to robot",
+   "reading": "Treat front as proximity to the robot, pick the black bowl with the smallest horizontal Euclidean distance to the robot base, and place it centered on top of the plate."
+  },
+  {
+   "name": "Cabinet-relative front",
+   "reading": "Using the cabinet's outward-facing direction as forward, pick the black bowl whose center projects farthest in that direction and place it centered on top of the plate."
+  },
+  {
+   "name": "Front specifies destination",
+   "reading": "Treat at the front as a placement instruction, allowing any black bowl to be picked and requiring it to rest fully supported within the positive-x half of the plate."
+  }
+ ],
+ "raw": "(from the new-prompt check, 2026-12-10)"
+}

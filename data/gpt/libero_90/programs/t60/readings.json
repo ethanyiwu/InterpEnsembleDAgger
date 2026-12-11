@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "Robot-frame center",
+   "reading": "Pick the black bowl whose center has the greatest robot-frame y coordinate and place it at the center of the tray\u2019s interior."
+  },
+  {
+   "name": "Viewer-frame center",
+   "reading": "Pick the black bowl whose center appears farthest left in the viewer\u2019s image and place it at the center of the tray\u2019s interior."
+  },
+  {
+   "name": "Leftmost bounding edge",
+   "reading": "Pick the black bowl with the greatest value of center y plus half its bounding-box width along robot-frame y and place it at the center of the tray\u2019s interior."
+  },
+  {
+   "name": "Broad descriptive matching",
+   "reading": "Among objects categorized as bowls or described as bowl-shaped containers whose descriptions indicate black or near-black coloring, pick the one with the greatest robot-frame center y and place it at the center of the tray\u2019s interior."
+  },
+  {
+   "name": "Center inside tray",
+   "reading": "Pick the black bowl with the greatest robot-frame center y and place it at the nearest supported position whose horizontal center lies inside the tray\u2019s interior, allowing its footprint to extend beyond the interior boundary."
+  },
+  {
+   "name": "Entire footprint inside tray",
+   "reading": "Pick the black bowl with the greatest robot-frame center y and place it at the nearest supported position where its entire horizontal footprint lies inside the tray\u2019s interior."
+  }
+ ],
+ "raw": "(from the new-prompt check, 2026-12-10)"
+}

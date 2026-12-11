@@ -1,0 +1,25 @@
+{
+ "readings": [
+  {
+   "name": "Full containment",
+   "reading": "Pick one container of alphabet soup and one box of cream cheese, and place both entirely inside the basket's interior."
+  },
+  {
+   "name": "Center containment",
+   "reading": "Pick one container of alphabet soup and one box of cream cheese, and place each object's center inside the basket's interior, allowing its edges to protrude."
+  },
+  {
+   "name": "Partial containment",
+   "reading": "Pick one container of alphabet soup and one box of cream cheese, and place each partly inside the basket's cavity with the basket supporting it."
+  },
+  {
+   "name": "Cream cheese category",
+   "reading": "Pick one container of alphabet soup and one packaged cream cheese object regardless of whether its packaging is a box, and place both entirely inside the basket."
+  },
+  {
+   "name": "All matching objects",
+   "reading": "Pick every container of alphabet soup and every box of cream cheese in the scene, and place them all entirely inside the basket."
+  }
+ ],
+ "raw": "(from the new-prompt check, 2026-12-10)"
+}

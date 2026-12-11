@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "nearest-center-euclidean",
+   "reading": "Pick the black bowl whose center has the smallest 3D (or equivalently xy-plane) Euclidean distance to the plate's center, and place it centered on the plate."
+  },
+  {
+   "name": "nearest-edge-gap",
+   "reading": "Pick the black bowl with the smallest gap between its bounding box and the plate's bounding box (edge-to-edge distance rather than center-to-center), and place it on the plate."
+  },
+  {
+   "name": "within-adjacency-threshold",
+   "reading": "Treat 'next to' as a hard threshold (e.g., bounding-box gap under ~5 cm or center distance under ~15 cm), pick the unique black bowl satisfying it, and fail or ask if none or several qualify."
+  },
+  {
+   "name": "lateral-side-adjacency",
+   "reading": "Treat 'next to' as beside the plate along the left-right (y) axis with overlapping forward (x) extent, picking the black bowl that is directly to the plate's left or right rather than in front of or behind it."
+  },
+  {
+   "name": "any-dark-bowl-category",
+   "reading": "Let 'black bowl' cover any bowl-like container that appears dark (including ramekins or other bowl-category objects whose description implies black), then choose the one nearest the plate and place it on the plate."
+  },
+  {
+   "name": "contrastive-disambiguation",
+   "reading": "Use 'next to the plate' only to distinguish among multiple black bowls, picking the one closer to the plate than the other black bowls by a clear margin, and if only one black bowl exists pick it regardless of its distance."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"nearest-center-euclidean\", \"reading\": \"Pick the black bowl whose center has the smallest 3D (or equivalently xy-plane) Euclidean distance to the plate's center, and place it centered on the plate.\"},\n  {\"name\": \"nearest-edge-gap\", \"reading\": \"Pick the black bowl with the smallest gap between its bounding box and the plate's bounding box (edge-to-edge distance rather than center-to-center), and place it on the plate.\"},\n  {\"name\": \"within-adjacency-threshold\", \"reading\": \"Treat 'next to' as a hard threshold (e.g., bounding-box gap under ~5 cm or center distance under ~15 cm), pick the unique black bowl satisfying it, and fail or ask if none or several qualify.\"},\n  {\"name\": \"lateral-side-adjacency\", \"reading\": \"Treat 'next to' as beside the plate along the left-right (y) axis with overlapping forward (x) extent, picking the black bowl that is directly to the plate's left or right rather than in front of or behind it.\"},\n  {\"name\": \"any-dark-bowl-category\", \"reading\": \"Let 'black bowl' cover any bowl-like container that appears dark (including ramekins or other bowl-category objects whose description implies black), then choose the one nearest the plate and place it on the plate.\"},\n  {\"name\": \"contrastive-disambiguation\", \"reading\": \"Use 'next to the plate' only to distinguish among multiple black bowls, picking the one closer to the plate than the other black bowls by a clear margin, and if only one black bowl exists pick it regardless of its distance.\"}\n]\n```\n"
+}

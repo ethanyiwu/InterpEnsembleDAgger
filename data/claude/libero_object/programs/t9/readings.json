@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "description-contains-tomato",
+   "reading": "Pick up every object whose description contains the word 'tomato' (e.g. tomato sauce can) and place each inside the basket."
+  },
+  {
+   "name": "tomato-based-products-broad",
+   "reading": "Pick up every object that is a tomato-derived food product by semantic knowledge (tomato sauce, ketchup, tomato paste, tomato soup, salsa, canned tomatoes, etc.) even if 'tomato' is not in its name, and place each in the basket."
+  },
+  {
+   "name": "processed-products-only",
+   "reading": "Pick up only packaged/processed tomato products (cans, bottles, jars, boxes of tomato-based food) and exclude raw whole tomatoes, placing them in the basket."
+  },
+  {
+   "name": "include-raw-tomatoes",
+   "reading": "Pick up every tomato-related item including raw/fresh tomato produce as well as packaged tomato products, and place each in the basket."
+  },
+  {
+   "name": "single-nearest-product",
+   "reading": "If multiple tomato products exist, pick only the one nearest the basket (Euclidean distance between centers) and place it in the basket, treating the plural loosely."
+  },
+  {
+   "name": "category-can-tomato",
+   "reading": "Pick up only objects in the 'can' category whose description mentions tomato, ignoring tomato items in other containers like bottles or jars, and place them in the basket."
+  }
+ ],
+ "raw": "[{\"name\": \"description-contains-tomato\", \"reading\": \"Pick up every object whose description contains the word 'tomato' (e.g. tomato sauce can) and place each inside the basket.\"}, {\"name\": \"tomato-based-products-broad\", \"reading\": \"Pick up every object that is a tomato-derived food product by semantic knowledge (tomato sauce, ketchup, tomato paste, tomato soup, salsa, canned tomatoes, etc.) even if 'tomato' is not in its name, and place each in the basket.\"}, {\"name\": \"processed-products-only\", \"reading\": \"Pick up only packaged/processed tomato products (cans, bottles, jars, boxes of tomato-based food) and exclude raw whole tomatoes, placing them in the basket.\"}, {\"name\": \"include-raw-tomatoes\", \"reading\": \"Pick up every tomato-related item including raw/fresh tomato produce as well as packaged tomato products, and place each in the basket.\"}, {\"name\": \"single-nearest-product\", \"reading\": \"If multiple tomato products exist, pick only the one nearest the basket (Euclidean distance between centers) and place it in the basket, treating the plural loosely.\"}, {\"name\": \"category-can-tomato\", \"reading\": \"Pick up only objects in the 'can' category whose description mentions tomato, ignoring tomato items in other containers like bottles or jars, and place them in the basket.\"}]\n"
+}

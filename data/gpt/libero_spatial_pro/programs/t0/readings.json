@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "Tabletop midpoint",
+   "reading": "Among objects labeled bowl and described as black whose tabletop centers project between the plate and ramekin centers, pick the one nearest their midpoint in horizontal Euclidean distance and place it centered on the plate."
+  },
+  {
+   "name": "Straight-line betweenness",
+   "reading": "Among objects labeled bowl and described as black whose tabletop centers project between the plate and ramekin centers, pick the one with the smallest perpendicular distance to their connecting line and place it centered on the plate."
+  },
+  {
+   "name": "Robot-relative lateral interval",
+   "reading": "Pick an object labeled bowl and described as black whose center has a y coordinate strictly between the plate and ramekin center y coordinates, regardless of its x coordinate, and place it centered on the plate."
+  },
+  {
+   "name": "Three-dimensional midpoint",
+   "reading": "Among objects labeled bowl and described as black whose three-dimensional centers project between the plate and ramekin centers, pick the one nearest their midpoint in three-dimensional Euclidean distance and place it centered on the plate."
+  },
+  {
+   "name": "Bowl-shaped vessel",
+   "reading": "Treat any black bowl-shaped vessel, including one categorized as a ramekin, as a bowl candidate, exclude the reference objects themselves, select the candidate whose tabletop center projects between the references and is nearest their midpoint, and place it centered on the plate."
+  },
+  {
+   "name": "Supported placement",
+   "reading": "Among objects labeled bowl and described as black whose tabletop centers project between the plate and ramekin centers, pick the one nearest their horizontal midpoint and place it anywhere on the plate that fully supports its base, without requiring their centers to align."
+  }
+ ],
+ "raw": "(from the new-prompt check, 2026-12-10)"
+}

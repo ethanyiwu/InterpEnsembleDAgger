@@ -1,0 +1,17 @@
+{
+ "readings": [
+  {
+   "name": "Green blocks",
+   "reading": "Pick up every block whose predominant color is green and place it inside the pink bowl."
+  },
+  {
+   "name": "Forest-green shade",
+   "reading": "Pick up only blocks whose predominant color is the dark green shade called forest green and place them inside the pink bowl."
+  },
+  {
+   "name": "Woodland palette",
+   "reading": "Pick up every block whose predominant color is a woodland vegetation or earth color, including green, brown, or tan, and place it inside the pink bowl."
+  }
+ ],
+ "raw": "[\n  {\n    \"name\": \"Green blocks\",\n    \"reading\": \"Pick up every block whose predominant color is green and place it inside the pink bowl.\"\n  },\n  {\n    \"name\": \"Forest-green shade\",\n    \"reading\": \"Pick up only blocks whose predominant color is the dark green shade called forest green and place them inside the pink bowl.\"\n  },\n  {\n    \"name\": \"Woodland palette\",\n    \"reading\": \"Pick up every block whose predominant color is a woodland vegetation or earth color, including green, brown, or tan, and place it inside the pink bowl.\"\n  }\n]"
+}

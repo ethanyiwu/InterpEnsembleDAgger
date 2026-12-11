@@ -1,0 +1,25 @@
+{
+ "readings": [
+  {
+   "name": "Tomato-based packaged foods",
+   "reading": "Pick all packaged foods whose defining ingredient is tomato, such as tomato sauce, paste, ketchup, or canned tomatoes, and place them resting inside the basket, allowing protrusion above its rim."
+  },
+  {
+   "name": "Any tomato-containing food",
+   "reading": "Pick all food products containing tomato as an ingredient, including mixed foods such as tomato-containing soups or meals, and place them resting inside the basket."
+  },
+  {
+   "name": "Fresh and processed tomatoes",
+   "reading": "Pick all fresh tomatoes and tomato-based food products, and place them resting inside the basket."
+  },
+  {
+   "name": "Center inside",
+   "reading": "Pick all packaged tomato-based foods and position each object's center within the basket's interior, without requiring its entire bounding box to fit inside."
+  },
+  {
+   "name": "Fully contained",
+   "reading": "Pick all packaged tomato-based foods and place each object's entire bounding box within the basket's interior below its rim."
+  }
+ ],
+ "raw": "[\n  {\n    \"name\": \"Tomato-based packaged foods\",\n    \"reading\": \"Pick all packaged foods whose defining ingredient is tomato, such as tomato sauce, paste, ketchup, or canned tomatoes, and place them resting inside the basket, allowing protrusion above its rim.\"\n  },\n  {\n    \"name\": \"Any tomato-containing food\",\n    \"reading\": \"Pick all food products containing tomato as an ingredient, including mixed foods such as tomato-containing soups or meals, and place them resting inside the basket.\"\n  },\n  {\n    \"name\": \"Fresh and processed tomatoes\",\n    \"reading\": \"Pick all fresh tomatoes and tomato-based food products, and place them resting inside the basket.\"\n  },\n  {\n    \"name\": \"Center inside\",\n    \"reading\": \"Pick all packaged tomato-based foods and position each object's center within the basket's interior, without requiring its entire bounding box to fit inside.\"\n  },\n  {\n    \"name\": \"Fully contained\",\n    \"reading\": \"Pick all packaged tomato-based foods and place each object's entire bounding box within the basket's interior below its rim.\"\n  }\n]"
+}

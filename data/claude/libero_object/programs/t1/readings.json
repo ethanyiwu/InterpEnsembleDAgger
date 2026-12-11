@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "tomato-sauce-only",
+   "reading": "Pick up only objects whose name or description explicitly contains 'sauce' (here just the tomato sauce can) and place each inside the basket."
+  },
+  {
+   "name": "sauces-and-condiments",
+   "reading": "Pick up every object that is a sauce or condiment in a broad sense, such as tomato sauce, ketchup, BBQ sauce, salad dressing or mayonnaise, and place each inside the basket."
+  },
+  {
+   "name": "all-cans-as-sauces",
+   "reading": "Treat every object in the 'can' category as a sauce, so pick up all cans (the tomato sauce can and the alphabet soup can) and place each inside the basket."
+  },
+  {
+   "name": "liquid-foods",
+   "reading": "Treat 'sauces' loosely as pourable or liquid foods, so pick up the tomato sauce can, the alphabet soup can and the liquid cartons (milk, orange juice) and place each inside the basket."
+  },
+  {
+   "name": "plural-requires-multiple",
+   "reading": "Because 'sauces' is plural, pick up all sauce items; if only one explicit sauce exists, also include the closest sauce-like item (the soup can) so that more than one object goes into the basket."
+  },
+  {
+   "name": "nearest-sauce-single",
+   "reading": "Pick up only the single sauce object nearest to the basket (by Euclidean distance between centers) and place it inside the basket."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"tomato-sauce-only\", \"reading\": \"Pick up only objects whose name or description explicitly contains 'sauce' (here just the tomato sauce can) and place each inside the basket.\"},\n  {\"name\": \"sauces-and-condiments\", \"reading\": \"Pick up every object that is a sauce or condiment in a broad sense, such as tomato sauce, ketchup, BBQ sauce, salad dressing or mayonnaise, and place each inside the basket.\"},\n  {\"name\": \"all-cans-as-sauces\", \"reading\": \"Treat every object in the 'can' category as a sauce, so pick up all cans (the tomato sauce can and the alphabet soup can) and place each inside the basket.\"},\n  {\"name\": \"liquid-foods\", \"reading\": \"Treat 'sauces' loosely as pourable or liquid foods, so pick up the tomato sauce can, the alphabet soup can and the liquid cartons (milk, orange juice) and place each inside the basket.\"},\n  {\"name\": \"plural-requires-multiple\", \"reading\": \"Because 'sauces' is plural, pick up all sauce items; if only one explicit sauce exists, also include the closest sauce-like item (the soup can) so that more than one object goes into the basket.\"},\n  {\"name\": \"nearest-sauce-single\", \"reading\": \"Pick up only the single sauce object nearest to the basket (by Euclidean distance between centers) and place it inside the basket.\"}\n]\n```\n"
+}

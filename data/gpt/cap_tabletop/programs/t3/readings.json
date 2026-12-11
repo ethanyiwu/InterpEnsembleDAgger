@@ -1,0 +1,21 @@
+{
+ "readings": [
+  {
+   "name": "Conventional cool hues",
+   "reading": "Pick all blocks whose colors are blue, cyan, green, or purple, excluding neutral gray, and place them wholly inside the brown bowl."
+  },
+  {
+   "name": "Cool hues plus gray",
+   "reading": "Pick all blue, cyan, green, purple, and gray blocks, treating gray as a cool color, and place them wholly inside the brown bowl."
+  },
+  {
+   "name": "Cool undertones",
+   "reading": "Pick all blocks whose particular shades have cool undertones, including cool pinks and cool grays but excluding warm variants of otherwise cool color families, and place them wholly inside the brown bowl."
+  },
+  {
+   "name": "Center-based containment",
+   "reading": "Pick all blue, cyan, green, or purple blocks and place each with its center inside the brown bowl's interior, allowing parts of the block to protrude."
+  }
+ ],
+ "raw": "[\n  {\n    \"name\": \"Conventional cool hues\",\n    \"reading\": \"Pick all blocks whose colors are blue, cyan, green, or purple, excluding neutral gray, and place them wholly inside the brown bowl.\"\n  },\n  {\n    \"name\": \"Cool hues plus gray\",\n    \"reading\": \"Pick all blue, cyan, green, purple, and gray blocks, treating gray as a cool color, and place them wholly inside the brown bowl.\"\n  },\n  {\n    \"name\": \"Cool undertones\",\n    \"reading\": \"Pick all blocks whose particular shades have cool undertones, including cool pinks and cool grays but excluding warm variants of otherwise cool color families, and place them wholly inside the brown bowl.\"\n  },\n  {\n    \"name\": \"Center-based containment\",\n    \"reading\": \"Pick all blue, cyan, green, or purple blocks and place each with its center inside the brown bowl's interior, allowing parts of the block to protrude.\"\n  }\n]"
+}

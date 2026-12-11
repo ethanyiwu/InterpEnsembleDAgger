@@ -1,0 +1,141 @@
+def program(robot):
+    def find(pred):
+        return next(o for o in robot.objects() if pred(o))
+
+    is_plate = lambda o: o.category == "plate"
+    is_mug = lambda o: o.category == "mug" and "white" in o.description.lower()
+    is_pud = lambda o: "pudding" in o.description.lower()
+    lo = lambda o, k: o.pos[k] - o.size[k] / 2
+    clip = lambda v: max(-0.08, min(0.08, v))
+
+    def mug_xy():
+        p, m = find(is_plate), find(is_mug)
+        return (abs(m.pos[0] - p.pos[0]) < p.size[0] / 2 + 0.03
+                and abs(m.pos[1] - p.pos[1]) < p.size[1] / 2 + 0.03)
+
+    def mug_ok():
+        p, m = find(is_plate), find(is_mug)
+        return mug_xy() and lo(m, 2) > lo(p, 2) - 0.01
+
+    def pud_ok():
+        p, d = find(is_plate), find(is_pud)
+        return (d.pos[1] < p.pos[1] - p.size[1] / 2
+                and p.pos[1] - d.pos[1] < p.size[1] / 2 + 0.17
+                and abs(d.pos[0] - p.pos[0]) < p.size[0] / 2 + 0.05)
+
+    def free(x, y, r):
+        for o in robot.objects():
+            if is_pud(o) or is_plate(o) or (is_mug(o) and mug_ok()):
+                continue
+            if (abs(o.pos[0] - x) < o.size[0] / 2 + r + 0.02
+                    and abs(o.pos[1] - y) < o.size[1] / 2 + r + 0.02):
+                return False
+        return True
+
+    def clear(x, y, hx, hy, skip, m):
+        return all(skip(o) or abs(o.pos[0] - x) >= o.size[0] / 2 + hx + m
+                   or abs(o.pos[1] - y) >= o.size[1] / 2 + hy + m
+                   for o in robot.objects())
+
+    def move_plate(m=0.02):
+        p, d = find(is_plate), find(is_pud)
+        hx, hy = p.size[0] / 2, p.size[1] / 2
+        r = max(d.size[0], d.size[1]) / 2
+        cs = [(i * 0.02, j * 0.02) for i in range(-5, 6) for j in range(-6, 7)]
+        cs = [c for c in cs if clear(c[0], c[1], hx, hy, is_plate, m)
+              and clear(c[0], c[1] - hy - r - 0.03, r, r,
+                        lambda o: is_plate(o) or is_pud(o), m)]
+        if not cs:
+            return
+        x, y = min(cs, key=lambda c: math.hypot(c[0], c[1]))
+        if math.hypot(x, y) > math.hypot(p.pos[0], p.pos[1]) - 0.03:
+            return
+        off = [0.0, 0.0]
+        for _ in range(3):
+            q = find(is_plate)
+            if math.hypot(q.pos[0] - x, q.pos[1] - y) < 0.05:
+                return
+            x0, y0, z0 = q.pos
+            try:
+                robot.grasp(q)
+                robot.place_at(x - off[0], y - off[1])
+            except PrimitiveError:
+                pass
+            q = find(is_plate)
+            if q.pos[2] > z0 + 0.02:
+                try:
+                    robot.place_at(x0, y0)
+                except PrimitiveError:
+                    pass
+                continue
+            if math.hypot(q.pos[0] - x0, q.pos[1] - y0) > 0.01:
+                ex, ey = q.pos[0] - x, q.pos[1] - y
+                if abs(ex) < 0.12 and abs(ey) < 0.12:
+                    off[0] = clip(off[0] + ex)
+                    off[1] = clip(off[1] + ey)
+
+    def pud_targets():
+        p, d = find(is_plate), find(is_pud)
+        r = max(d.size[0], d.size[1]) / 2
+        edge = min(lo(p, 1), lo(find(is_mug), 1)) if mug_xy() else lo(p, 1)
+        ts = [(p.pos[0] + dx, edge - r - gap)
+              for gap in (0.03, 0.05, 0.02, 0.07) for dx in (0.0, -0.03, 0.03, -0.06)]
+        ts = [t for t in ts if p.pos[1] - t[1] < p.size[1] / 2 + 0.16]
+        good = [t for t in ts if free(t[0], t[1], r)]
+        return good or ts
+
+    def pud_space():
+        d = find(is_pud)
+        r = max(d.size[0], d.size[1]) / 2
+        return any(free(t[0], t[1], r) for t in pud_targets())
+
+    def attempt(pred, goal, ok, use_on=False, n=4):
+        off = [0.0, 0.0]
+        for i in range(n):
+            if ok():
+                return True
+            try:
+                o = find(pred)
+                z0 = o.pos[2]
+                robot.grasp(o)
+                lifted = find(pred).pos[2] > z0 + 0.01
+                tx, ty = goal(i)
+                on = use_on and i % 3 == 0
+                if on:
+                    robot.place_on(find(is_plate))
+                else:
+                    robot.place_at(tx - off[0], ty - off[1])
+                if lifted and not on:
+                    o = find(pred)
+                    ex, ey = o.pos[0] - tx, o.pos[1] - ty
+                    if abs(ex) < 0.1 and abs(ey) < 0.1:
+                        off[0] = clip(off[0] + ex)
+                        off[1] = clip(off[1] + ey)
+            except PrimitiveError:
+                continue
+        return ok()
+
+    def pud_goal(i):
+        ts = pud_targets()
+        return ts[i % len(ts)]
+
+    def mug_goal(i):
+        p = find(is_plate)
+        return p.pos[0], p.pos[1]
+
+    mug = lambda n=4: attempt(is_mug, mug_goal, mug_ok, True, n)
+    pud = lambda n=4: attempt(is_pud, pud_goal, pud_ok, False, n)
+
+    p0 = find(is_plate)
+    if (not mug_ok() and math.hypot(p0.pos[0], p0.pos[1]) > 0.13
+            and (p0.pos[0] > 0.12 or not pud_space())):
+        move_plate(0.05)
+    if not mug():
+        move_plate(0.02)
+        mug()
+    pud()
+    for _ in range(3):
+        if mug_ok() and pud_ok():
+            break
+        mug(3)
+        pud(3)

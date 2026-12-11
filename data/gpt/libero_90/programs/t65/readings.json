@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "Robot-relative centers",
+   "reading": "Pick a predominantly red mug and place it upright at the center of the plate whose center has the greatest y coordinate."
+  },
+  {
+   "name": "Opposite-viewer left",
+   "reading": "Pick a predominantly red mug and place it upright at the center of the plate whose center has the smallest y coordinate, interpreting left from a viewer facing the robot."
+  },
+  {
+   "name": "Left of the mug",
+   "reading": "Pick a predominantly red mug and place it upright at the center of the nearest plate by planar Euclidean center distance among plates with centers at greater y than the mug."
+  },
+  {
+   "name": "Leftmost extent",
+   "reading": "Pick a predominantly red mug and place it upright at the center of the plate whose bounding box reaches farthest in the positive y direction."
+  },
+  {
+   "name": "Red-accented mugs qualify",
+   "reading": "Treat any mug with salient red coloring, including a multicolored mug, as an eligible pickup and place the selected mug upright at the center of the plate with the greatest center y coordinate."
+  },
+  {
+   "name": "Supported anywhere on the plate",
+   "reading": "Pick a predominantly red mug and place it upright anywhere it can rest stably on the plate with the greatest center y coordinate, without requiring the mug to be centered."
+  }
+ ],
+ "raw": "(from the new-prompt check, 2026-12-10)"
+}

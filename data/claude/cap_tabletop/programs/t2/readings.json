@@ -1,0 +1,25 @@
+{
+ "readings": [
+  {
+   "name": "green-to-blue hues",
+   "reading": "Pick up every block whose color is green, teal, cyan, or blue (hues from green through blue) and place each one in the brown bowl."
+  },
+  {
+   "name": "include purple",
+   "reading": "Pick up every block whose color is green, teal, cyan, blue, or purple/violet, treating purple as a cool color, and place each one in the brown bowl."
+  },
+  {
+   "name": "include cool neutrals",
+   "reading": "Pick up every block that is green, teal, cyan, blue, or purple, and also any gray or silver block treated as a cool neutral, and place each one in the brown bowl."
+  },
+  {
+   "name": "blue family only",
+   "reading": "Pick up only blocks in the blue family (blue, cyan, teal, navy), excluding green and purple, and place each one in the brown bowl."
+  },
+  {
+   "name": "strict primary cool colors",
+   "reading": "Pick up only blocks whose color is plainly named blue or green, excluding intermediate shades such as cyan, teal, or purple, and place each one in the brown bowl."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"green-to-blue hues\", \"reading\": \"Pick up every block whose color is green, teal, cyan, or blue (hues from green through blue) and place each one in the brown bowl.\"},\n  {\"name\": \"include purple\", \"reading\": \"Pick up every block whose color is green, teal, cyan, blue, or purple/violet, treating purple as a cool color, and place each one in the brown bowl.\"},\n  {\"name\": \"include cool neutrals\", \"reading\": \"Pick up every block that is green, teal, cyan, blue, or purple, and also any gray or silver block treated as a cool neutral, and place each one in the brown bowl.\"},\n  {\"name\": \"blue family only\", \"reading\": \"Pick up only blocks in the blue family (blue, cyan, teal, navy), excluding green and purple, and place each one in the brown bowl.\"},\n  {\"name\": \"strict primary cool colors\", \"reading\": \"Pick up only blocks whose color is plainly named blue or green, excluding intermediate shades such as cyan, teal, or purple, and place each one in the brown bowl.\"}\n]\n```\n"
+}

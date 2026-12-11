@@ -1,0 +1,9 @@
+def program(robot):
+    bowls = [obj for obj in robot.objects() if obj.category == "bowl"]
+    left = max(bowls, key=lambda obj: obj.pos[1])
+    right = min(bowls, key=lambda obj: obj.pos[1])
+    tray = next(obj for obj in robot.objects() if obj.category == "tray")
+    robot.grasp(left)
+    robot.place_on(right)
+    robot.grasp(right)
+    robot.place_on(tray)

@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "lateral median",
+   "reading": "Sort the black bowls by their left-right coordinate (y), pick the one with the median y value, and place it on top of the plate."
+  },
+  {
+   "name": "depth median",
+   "reading": "Sort the black bowls by their forward distance from the robot (x), pick the one with the median x value, and place it on top of the plate."
+  },
+  {
+   "name": "closest to group centroid",
+   "reading": "Compute the mean (x, y) position of all black bowls, pick the bowl whose center is nearest to that centroid in the horizontal plane, and place it on top of the plate."
+  },
+  {
+   "name": "medoid",
+   "reading": "Pick the black bowl whose summed horizontal distance to all the other black bowls is smallest, and place it on top of the plate."
+  },
+  {
+   "name": "principal-axis median",
+   "reading": "Find the horizontal axis along which the black bowls are most spread out, project the bowls onto it, pick the bowl with the median projection, and place it on top of the plate."
+  },
+  {
+   "name": "closest to table center",
+   "reading": "Pick the black bowl whose center is nearest in the horizontal plane to the center of the table/workspace, and place it on top of the plate."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"lateral median\", \"reading\": \"Sort the black bowls by their left-right coordinate (y), pick the one with the median y value, and place it on top of the plate.\"},\n  {\"name\": \"depth median\", \"reading\": \"Sort the black bowls by their forward distance from the robot (x), pick the one with the median x value, and place it on top of the plate.\"},\n  {\"name\": \"closest to group centroid\", \"reading\": \"Compute the mean (x, y) position of all black bowls, pick the bowl whose center is nearest to that centroid in the horizontal plane, and place it on top of the plate.\"},\n  {\"name\": \"medoid\", \"reading\": \"Pick the black bowl whose summed horizontal distance to all the other black bowls is smallest, and place it on top of the plate.\"},\n  {\"name\": \"principal-axis median\", \"reading\": \"Find the horizontal axis along which the black bowls are most spread out, project the bowls onto it, pick the bowl with the median projection, and place it on top of the plate.\"},\n  {\"name\": \"closest to table center\", \"reading\": \"Pick the black bowl whose center is nearest in the horizontal plane to the center of the table/workspace, and place it on top of the plate.\"}\n]\n```\n"
+}

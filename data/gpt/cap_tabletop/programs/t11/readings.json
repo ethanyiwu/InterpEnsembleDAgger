@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "Nearest to the block",
+   "reading": "Pick up the red block and place it atop the bowl whose center has the smallest three-dimensional Euclidean distance from the block\u2019s initial center."
+  },
+  {
+   "name": "Nearest across the tabletop",
+   "reading": "Pick up the red block and place it atop the bowl whose center has the smallest Euclidean distance from the block\u2019s initial center using only x and y coordinates."
+  },
+  {
+   "name": "Nearest edges",
+   "reading": "Pick up the red block and place it atop the bowl with the smallest gap between its bounding-box footprint and the block\u2019s initial bounding-box footprint in the tabletop plane."
+  },
+  {
+   "name": "Nearest to the robot",
+   "reading": "Pick up the red block and place it atop the bowl whose center is closest to the coordinate origin, interpreted as the robot\u2019s location, in the tabletop plane."
+  },
+  {
+   "name": "Nearest by forward depth",
+   "reading": "Pick up the red block and place it atop the bowl with the smallest center x coordinate, interpreting closest as least far forward from the robot."
+  },
+  {
+   "name": "Inside the nearest bowl",
+   "reading": "Pick up the red block and place it inside the bowl whose center is nearest to the block\u2019s initial center in the tabletop plane, interpreting on the bowl as placement into its receptacle."
+  }
+ ],
+ "raw": "[\n  {\n    \"name\": \"Nearest to the block\",\n    \"reading\": \"Pick up the red block and place it atop the bowl whose center has the smallest three-dimensional Euclidean distance from the block\u2019s initial center.\"\n  },\n  {\n    \"name\": \"Nearest across the tabletop\",\n    \"reading\": \"Pick up the red block and place it atop the bowl whose center has the smallest Euclidean distance from the block\u2019s initial center using only x and y coordinates.\"\n  },\n  {\n    \"name\": \"Nearest edges\",\n    \"reading\": \"Pick up the red block and place it atop the bowl with the smallest gap between its bounding-box footprint and the block\u2019s initial bounding-box footprint in the tabletop plane.\"\n  },\n  {\n    \"name\": \"Nearest to the robot\",\n    \"reading\": \"Pick up the red block and place it atop the bowl whose center is closest to the coordinate origin, interpreted as the robot\u2019s location, in the tabletop plane.\"\n  },\n  {\n    \"name\": \"Nearest by forward depth\",\n    \"reading\": \"Pick up the red block and place it atop the bowl with the smallest center x coordinate, interpreting closest as least far forward from the robot.\"\n  },\n  {\n    \"name\": \"Inside the nearest bowl\",\n    \"reading\": \"Pick up the red block and place it inside the bowl whose center is nearest to the block\u2019s initial center in the tabletop plane, interpreting on the bowl as placement into its receptacle.\"\n  }\n]"
+}

@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "Robot-left, centered placement",
+   "reading": "Pick a uniformly white mug, select the plate with the greatest center y coordinate, and place the mug supported on the plate with their horizontal centers aligned."
+  },
+  {
+   "name": "Opposite-viewpoint left",
+   "reading": "Pick a uniformly white mug, interpret left from a person facing the robot so that the plate with the smallest center y coordinate is selected, and center the mug on that plate."
+  },
+  {
+   "name": "Nearest plate to the mug's left",
+   "reading": "Pick a uniformly white mug, select the plate with the smallest horizontal Euclidean center distance among plates whose centers have greater y than the mug's center, and center the mug on that plate."
+  },
+  {
+   "name": "Leftmost plate boundary",
+   "reading": "Pick a uniformly white mug, select the plate whose bounding box extends farthest in the positive y direction, and center the mug on that plate."
+  },
+  {
+   "name": "White includes mixed colors",
+   "reading": "Treat any mug with white as part of its coloration as an eligible source, including a yellow and white mug, and center one eligible mug on the plate with the greatest center y coordinate."
+  },
+  {
+   "name": "Supported anywhere on the plate",
+   "reading": "Pick a uniformly white mug, select the plate with the greatest center y coordinate, and allow any stable placement of the mug on the plate without requiring their horizontal centers to align."
+  }
+ ],
+ "raw": "(from the new-prompt check, 2026-12-10)"
+}

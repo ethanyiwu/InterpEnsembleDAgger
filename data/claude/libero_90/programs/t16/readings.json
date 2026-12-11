@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "front=max x, middle=median x",
+   "reading": "Pick the black bowl with the largest x (farthest forward along the robot's x axis) and place it on the black bowl whose x coordinate is the median among the black bowls."
+  },
+  {
+   "name": "front=min x (viewer side), middle=median x",
+   "reading": "Treat 'front' as the side nearest the robot/viewer: pick the black bowl with the smallest x and place it on the black bowl whose x coordinate is the median among the black bowls."
+  },
+  {
+   "name": "front=max x, middle=nearest bowl centroid",
+   "reading": "Pick the black bowl with the largest x and place it on the remaining black bowl whose (x, y) position is closest to the 2D centroid of all black bowls."
+  },
+  {
+   "name": "front=min x, middle=nearest table center",
+   "reading": "Pick the black bowl with the smallest x and place it on the remaining black bowl closest in (x, y) to the center of the table or workspace, taken as the origin."
+  },
+  {
+   "name": "front=min x, middle=median y (left-right)",
+   "reading": "Pick the black bowl with the smallest x and place it on the remaining black bowl whose y coordinate is the median, so 'middle' means between the left and right bowls."
+  },
+  {
+   "name": "front=nearest robot base, middle=median x",
+   "reading": "Pick the black bowl with the smallest Euclidean (x, y) distance to the robot base and place it on the remaining black bowl whose x coordinate is the median among the black bowls."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"front=max x, middle=median x\", \"reading\": \"Pick the black bowl with the largest x (farthest forward along the robot's x axis) and place it on the black bowl whose x coordinate is the median among the black bowls.\"},\n  {\"name\": \"front=min x (viewer side), middle=median x\", \"reading\": \"Treat 'front' as the side nearest the robot/viewer: pick the black bowl with the smallest x and place it on the black bowl whose x coordinate is the median among the black bowls.\"},\n  {\"name\": \"front=max x, middle=nearest bowl centroid\", \"reading\": \"Pick the black bowl with the largest x and place it on the remaining black bowl whose (x, y) position is closest to the 2D centroid of all black bowls.\"},\n  {\"name\": \"front=min x, middle=nearest table center\", \"reading\": \"Pick the black bowl with the smallest x and place it on the remaining black bowl closest in (x, y) to the center of the table or workspace, taken as the origin.\"},\n  {\"name\": \"front=min x, middle=median y (left-right)\", \"reading\": \"Pick the black bowl with the smallest x and place it on the remaining black bowl whose y coordinate is the median, so 'middle' means between the left and right bowls.\"},\n  {\"name\": \"front=nearest robot base, middle=median x\", \"reading\": \"Pick the black bowl with the smallest Euclidean (x, y) distance to the robot base and place it on the remaining black bowl whose x coordinate is the median among the black bowls.\"}\n]\n```\n"
+}

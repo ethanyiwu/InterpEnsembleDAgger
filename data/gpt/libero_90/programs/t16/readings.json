@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "Robot-facing front, middle by rank",
+   "reading": "Among category=bowl objects described as black, pick the bowl with the smallest x coordinate and place it upright, centered atop the distinct bowl nearest the median x coordinate of those bowls."
+  },
+  {
+   "name": "Forwardmost front",
+   "reading": "Among category=bowl objects described as black, pick the bowl with the largest x coordinate and place it upright, centered atop the distinct bowl nearest the median x coordinate of those bowls."
+  },
+  {
+   "name": "Viewer-relative positions",
+   "reading": "Among black bowls, pick the bowl nearest the viewer along the viewing direction and place it centered atop the distinct bowl nearest the median depth of those bowls in the viewer's frame."
+  },
+  {
+   "name": "Nearest and geometrically central",
+   "reading": "Among black bowls, pick the bowl with the shortest horizontal Euclidean distance to the robot base and place it centered atop the distinct bowl nearest the horizontal centroid of all black-bowl centers."
+  },
+  {
+   "name": "Middle of the whole layout",
+   "reading": "Among black bowls, pick the bowl with the smallest x coordinate and place it centered atop the distinct black bowl nearest the horizontal centroid of all movable objects in the scene."
+  },
+  {
+   "name": "Appearance-based nested stack",
+   "reading": "Among all vessels that appear black and bowl-shaped regardless of category label, pick the one with the smallest x coordinate and lower it upright into the distinct vessel nearest their median x coordinate until it forms a nested stack."
+  }
+ ],
+ "raw": "(from the new-prompt check, 2026-12-10)"
+}

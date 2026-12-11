@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "Robot-frame centers",
+   "reading": "Among objects categorized as bowls, select the greatest-y center as left and the smallest-y center as right, place the left bowl upright atop the right bowl with their horizontal centers aligned, and move the stack to the tray\u2019s interior center."
+  },
+  {
+   "name": "Camera-frame centers",
+   "reading": "Among objects categorized as bowls, select the leftmost and rightmost projected centers in the camera image, place the image-left bowl atop the image-right bowl, and move the stack to the tray\u2019s interior center."
+  },
+  {
+   "name": "Bounding-box extremes",
+   "reading": "Among distinct objects categorized as bowls, select the ordered pair spanning the greatest distance from the left bowl\u2019s greatest-y bounding-box edge to the right bowl\u2019s smallest-y edge, stack the former atop the latter, and move the stack to the tray\u2019s interior center."
+  },
+  {
+   "name": "Nested bowls",
+   "reading": "Select the greatest-y and smallest-y centers among objects categorized as bowls, insert the left bowl into the right bowl until their shapes support a nested stack, and move the nested pair to the tray\u2019s interior center."
+  },
+  {
+   "name": "Description-based bowls",
+   "reading": "Treat every object whose description identifies it as a bowl as eligible regardless of its category label, select the greatest-y and smallest-y centers, stack the left bowl atop the right bowl, and move the stack to the tray\u2019s interior center."
+  },
+  {
+   "name": "Nearest fully contained placement",
+   "reading": "Select the greatest-y and smallest-y centers among objects categorized as bowls, stack the left bowl atop the right bowl, and place the stack fully inside the tray at the feasible position requiring the least horizontal movement from the right bowl\u2019s original center."
+  }
+ ],
+ "raw": "(from the new-prompt check, 2026-12-10)"
+}

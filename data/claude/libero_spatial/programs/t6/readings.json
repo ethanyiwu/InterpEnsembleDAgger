@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "nearest-center-3d",
+   "reading": "Pick the black bowl whose center has the smallest 3D Euclidean distance to the cookie box center, and place it centered on the plate."
+  },
+  {
+   "name": "nearest-center-xy",
+   "reading": "Pick the black bowl whose center has the smallest horizontal (x-y plane) distance to the cookie box center, ignoring height, and place it on the plate."
+  },
+  {
+   "name": "nearest-bbox-gap",
+   "reading": "Pick the black bowl whose bounding box has the smallest edge-to-edge gap to the cookie box's bounding box, and place it on the plate."
+  },
+  {
+   "name": "adjacent-threshold",
+   "reading": "Pick the black bowl only if its horizontal gap to the cookie box is within a small adjacency threshold (e.g. a few centimeters) and no other object lies between them; otherwise treat the instruction as unsatisfiable, then place it on the plate."
+  },
+  {
+   "name": "lateral-side-neighbor",
+   "reading": "Pick the black bowl that sits beside the cookie box along the left-right (y) axis with overlapping x extent, choosing the one with the smallest y-offset, and place it on the plate."
+  },
+  {
+   "name": "any-bowl-category",
+   "reading": "Treat 'black bowl' as any object of category bowl (ignoring color/description), pick the one nearest the cookie box by horizontal center distance, and place it on the plate."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"nearest-center-3d\", \"reading\": \"Pick the black bowl whose center has the smallest 3D Euclidean distance to the cookie box center, and place it centered on the plate.\"},\n  {\"name\": \"nearest-center-xy\", \"reading\": \"Pick the black bowl whose center has the smallest horizontal (x-y plane) distance to the cookie box center, ignoring height, and place it on the plate.\"},\n  {\"name\": \"nearest-bbox-gap\", \"reading\": \"Pick the black bowl whose bounding box has the smallest edge-to-edge gap to the cookie box's bounding box, and place it on the plate.\"},\n  {\"name\": \"adjacent-threshold\", \"reading\": \"Pick the black bowl only if its horizontal gap to the cookie box is within a small adjacency threshold (e.g. a few centimeters) and no other object lies between them; otherwise treat the instruction as unsatisfiable, then place it on the plate.\"},\n  {\"name\": \"lateral-side-neighbor\", \"reading\": \"Pick the black bowl that sits beside the cookie box along the left-right (y) axis with overlapping x extent, choosing the one with the smallest y-offset, and place it on the plate.\"},\n  {\"name\": \"any-bowl-category\", \"reading\": \"Treat 'black bowl' as any object of category bowl (ignoring color/description), pick the one nearest the cookie box by horizontal center distance, and place it on the plate.\"}\n]\n```\n"
+}

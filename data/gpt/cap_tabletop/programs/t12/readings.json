@@ -1,0 +1,25 @@
+{
+ "readings": [
+  {
+   "name": "Resting in the bowl",
+   "reading": "Pick a red object categorized as a block and place it resting in the cavity of a green object categorized as a bowl, allowing the block to protrude above the rim."
+  },
+  {
+   "name": "Complete containment",
+   "reading": "Pick a red block and place its entire volume inside the green bowl\u2019s cavity below the rim."
+  },
+  {
+   "name": "Center containment",
+   "reading": "Pick a red block and place its center inside the green bowl\u2019s cavity, without requiring the block\u2019s entire volume to fit inside."
+  },
+  {
+   "name": "Broad color families",
+   "reading": "Treat shades such as crimson or maroon as red and lime or olive as green when selecting the block and bowl, then place the selected block resting in the selected bowl\u2019s cavity."
+  },
+  {
+   "name": "Shape-based categories",
+   "reading": "Treat any red solid cuboid as a block and any green open bowl-shaped container as a bowl regardless of their supplied category labels, then place the selected block resting in the selected bowl\u2019s cavity."
+  }
+ ],
+ "raw": "[\n  {\n    \"name\": \"Resting in the bowl\",\n    \"reading\": \"Pick a red object categorized as a block and place it resting in the cavity of a green object categorized as a bowl, allowing the block to protrude above the rim.\"\n  },\n  {\n    \"name\": \"Complete containment\",\n    \"reading\": \"Pick a red block and place its entire volume inside the green bowl\u2019s cavity below the rim.\"\n  },\n  {\n    \"name\": \"Center containment\",\n    \"reading\": \"Pick a red block and place its center inside the green bowl\u2019s cavity, without requiring the block\u2019s entire volume to fit inside.\"\n  },\n  {\n    \"name\": \"Broad color families\",\n    \"reading\": \"Treat shades such as crimson or maroon as red and lime or olive as green when selecting the block and bowl, then place the selected block resting in the selected bowl\u2019s cavity.\"\n  },\n  {\n    \"name\": \"Shape-based categories\",\n    \"reading\": \"Treat any red solid cuboid as a block and any green open bowl-shaped container as a bowl regardless of their supplied category labels, then place the selected block resting in the selected bowl\u2019s cavity.\"\n  }\n]"
+}

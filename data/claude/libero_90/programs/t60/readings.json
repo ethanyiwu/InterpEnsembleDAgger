@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "robot-frame leftmost",
+   "reading": "Among objects described as black bowls, pick the one with the largest center y (leftmost in the robot's frame, y-left) and place it inside the wooden tray."
+  },
+  {
+   "name": "viewer-frame leftmost",
+   "reading": "Assume a camera or viewer facing the robot, so left corresponds to smallest y; among black bowls, pick the one with the smallest center y and place it in the tray."
+  },
+  {
+   "name": "absolute left half",
+   "reading": "Pick a black bowl whose center lies on the left side of the workspace (y > 0 in the robot frame), regardless of how many black bowls there are, and place it in the tray."
+  },
+  {
+   "name": "left by bbox edge",
+   "reading": "Among black bowls, pick the one whose bounding-box left edge (center y + size_y/2) is greatest, rather than comparing centers, and place it in the tray."
+  },
+  {
+   "name": "any bowl category",
+   "reading": "Treat 'black bowl' as any object of category bowl, regardless of color, and pick the one with the largest center y to place in the tray."
+  },
+  {
+   "name": "left relative to tray-far",
+   "reading": "Interpret 'on the left' relative to the other black bowls along the axis perpendicular to the line toward the tray, picking the black bowl farthest from the tray side among them, and place it in the tray."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"robot-frame leftmost\", \"reading\": \"Among objects described as black bowls, pick the one with the largest center y (leftmost in the robot's frame, y-left) and place it inside the wooden tray.\"},\n  {\"name\": \"viewer-frame leftmost\", \"reading\": \"Assume a camera or viewer facing the robot, so left corresponds to smallest y; among black bowls, pick the one with the smallest center y and place it in the tray.\"},\n  {\"name\": \"absolute left half\", \"reading\": \"Pick a black bowl whose center lies on the left side of the workspace (y > 0 in the robot frame), regardless of how many black bowls there are, and place it in the tray.\"},\n  {\"name\": \"left by bbox edge\", \"reading\": \"Among black bowls, pick the one whose bounding-box left edge (center y + size_y/2) is greatest, rather than comparing centers, and place it in the tray.\"},\n  {\"name\": \"any bowl category\", \"reading\": \"Treat 'black bowl' as any object of category bowl, regardless of color, and pick the one with the largest center y to place in the tray.\"},\n  {\"name\": \"left relative to tray-far\", \"reading\": \"Interpret 'on the left' relative to the other black bowls along the axis perpendicular to the line toward the tray, picking the black bowl farthest from the tray side among them, and place it in the tray.\"}\n]\n```\n"
+}

@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "milk-derived strict",
+   "reading": "Pick up every object whose description or category names a food made from milk (milk carton, cream cheese box, butter box) and place each inside the basket."
+  },
+  {
+   "name": "liquid dairy only",
+   "reading": "Pick up only drinkable dairy products (the milk carton) and place them in the basket, excluding solid/spread items like cream cheese and butter."
+  },
+  {
+   "name": "category-label match",
+   "reading": "Pick up only objects whose category field itself denotes dairy (e.g., cream_cheese), ignoring objects with generic categories like carton or box even if their description says milk or butter, and place them in the basket."
+  },
+  {
+   "name": "include creamy dressings",
+   "reading": "Pick up all milk-derived items plus items that commonly contain dairy, such as a salad dressing bottle (e.g., ranch/creamy dressing), and place them all in the basket."
+  },
+  {
+   "name": "refrigerated items",
+   "reading": "Interpret 'dairy products' loosely as the refrigerated-aisle items (milk, cream cheese, butter, salad dressing) and place all of them in the basket."
+  },
+  {
+   "name": "single nearest dairy",
+   "reading": "Pick up only one dairy item, the milk-derived object closest to the basket by horizontal Euclidean distance, and place it in the basket."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"milk-derived strict\", \"reading\": \"Pick up every object whose description or category names a food made from milk (milk carton, cream cheese box, butter box) and place each inside the basket.\"},\n  {\"name\": \"liquid dairy only\", \"reading\": \"Pick up only drinkable dairy products (the milk carton) and place them in the basket, excluding solid/spread items like cream cheese and butter.\"},\n  {\"name\": \"category-label match\", \"reading\": \"Pick up only objects whose category field itself denotes dairy (e.g., cream_cheese), ignoring objects with generic categories like carton or box even if their description says milk or butter, and place them in the basket.\"},\n  {\"name\": \"include creamy dressings\", \"reading\": \"Pick up all milk-derived items plus items that commonly contain dairy, such as a salad dressing bottle (e.g., ranch/creamy dressing), and place them all in the basket.\"},\n  {\"name\": \"refrigerated items\", \"reading\": \"Interpret 'dairy products' loosely as the refrigerated-aisle items (milk, cream cheese, butter, salad dressing) and place all of them in the basket.\"},\n  {\"name\": \"single nearest dairy\", \"reading\": \"Pick up only one dairy item, the milk-derived object closest to the basket by horizontal Euclidean distance, and place it in the basket.\"}\n]\n```\n"
+}

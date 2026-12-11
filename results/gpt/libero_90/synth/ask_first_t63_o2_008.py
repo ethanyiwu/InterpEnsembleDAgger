@@ -1,0 +1,18 @@
+def program(robot):
+    objects = robot.objects()
+    right, left = sorted(
+        (obj for obj in objects if obj.category == "bowl"),
+        key=lambda obj: obj.pos[1],
+    )
+    tray = next(obj for obj in objects if obj.category == "tray")
+    left_pos = left.pos
+
+    robot.grasp(right)
+    robot.place_on(tray)
+
+    left, right = sorted(
+        (obj for obj in robot.objects() if obj.category == "bowl"),
+        key=lambda obj: math.dist(obj.pos, left_pos),
+    )
+    robot.grasp(left)
+    robot.place_on(right)

@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "strict breakfast foods",
+   "reading": "Pick up only items commonly eaten or drunk at breakfast (e.g., orange juice, milk, cereal, butter, cream cheese) and place each in the basket, excluding condiments, soups, and desserts."
+  },
+  {
+   "name": "juice only",
+   "reading": "Treat only breakfast beverages such as the orange juice carton as breakfast items and place just those in the basket."
+  },
+  {
+   "name": "include sweets/pudding",
+   "reading": "Treat orange juice plus sweet snack-like foods such as chocolate pudding as breakfast items and place all of them in the basket."
+  },
+  {
+   "name": "include breakfast condiments",
+   "reading": "Treat breakfast foods plus condiments plausibly used at breakfast (e.g., ketchup for eggs, but not bbq sauce or salad dressing) as breakfast items and place them all in the basket."
+  },
+  {
+   "name": "dairy/carton category",
+   "reading": "Treat every object in the carton or dairy categories (juice, milk, cream cheese, butter, yogurt) as breakfast items and place all of them in the basket."
+  },
+  {
+   "name": "single closest item",
+   "reading": "Pick only the breakfast item nearest to the basket (by Euclidean center distance) and place it in the basket."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"strict breakfast foods\", \"reading\": \"Pick up only items commonly eaten or drunk at breakfast (e.g., orange juice, milk, cereal, butter, cream cheese) and place each in the basket, excluding condiments, soups, and desserts.\"},\n  {\"name\": \"juice only\", \"reading\": \"Treat only breakfast beverages such as the orange juice carton as breakfast items and place just those in the basket.\"},\n  {\"name\": \"include sweets/pudding\", \"reading\": \"Treat orange juice plus sweet snack-like foods such as chocolate pudding as breakfast items and place all of them in the basket.\"},\n  {\"name\": \"include breakfast condiments\", \"reading\": \"Treat breakfast foods plus condiments plausibly used at breakfast (e.g., ketchup for eggs, but not bbq sauce or salad dressing) as breakfast items and place them all in the basket.\"},\n  {\"name\": \"dairy/carton category\", \"reading\": \"Treat every object in the carton or dairy categories (juice, milk, cream cheese, butter, yogurt) as breakfast items and place all of them in the basket.\"},\n  {\"name\": \"single closest item\", \"reading\": \"Pick only the breakfast item nearest to the basket (by Euclidean center distance) and place it in the basket.\"}\n]\n```\n"
+}

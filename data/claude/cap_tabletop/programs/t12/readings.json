@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "exact-match single",
+   "reading": "Pick the one object whose category is block and whose description color is exactly 'red', and place it at the center of the one bowl whose description color is exactly 'green'."
+  },
+  {
+   "name": "all red blocks",
+   "reading": "Pick every block whose color is exactly 'red' and place each of them into the green bowl, one after another, at the bowl's center."
+  },
+  {
+   "name": "nearest-to-bowl disambiguation",
+   "reading": "If several red blocks or green bowls exist, choose the red block with the smallest Euclidean xy distance to a green bowl, and place it in that nearest green bowl."
+  },
+  {
+   "name": "nearest-to-robot disambiguation",
+   "reading": "If several red blocks or green bowls exist, choose the red block and the green bowl closest to the robot base at the origin, and place the block at that bowl's center."
+  },
+  {
+   "name": "broad color family",
+   "reading": "Treat 'red' as covering reddish hues (red, pink, maroon, crimson, etc.) and 'green' as covering greenish hues, picking the best-matching reddish block and placing it in the best-matching greenish bowl."
+  },
+  {
+   "name": "free spot in bowl",
+   "reading": "Place the red block inside the green bowl's footprint at a position offset from objects already in the bowl, rather than always at the bowl's exact center."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"exact-match single\", \"reading\": \"Pick the one object whose category is block and whose description color is exactly 'red', and place it at the center of the one bowl whose description color is exactly 'green'.\"},\n  {\"name\": \"all red blocks\", \"reading\": \"Pick every block whose color is exactly 'red' and place each of them into the green bowl, one after another, at the bowl's center.\"},\n  {\"name\": \"nearest-to-bowl disambiguation\", \"reading\": \"If several red blocks or green bowls exist, choose the red block with the smallest Euclidean xy distance to a green bowl, and place it in that nearest green bowl.\"},\n  {\"name\": \"nearest-to-robot disambiguation\", \"reading\": \"If several red blocks or green bowls exist, choose the red block and the green bowl closest to the robot base at the origin, and place the block at that bowl's center.\"},\n  {\"name\": \"broad color family\", \"reading\": \"Treat 'red' as covering reddish hues (red, pink, maroon, crimson, etc.) and 'green' as covering greenish hues, picking the best-matching reddish block and placing it in the best-matching greenish bowl.\"},\n  {\"name\": \"free spot in bowl\", \"reading\": \"Place the red block inside the green bowl's footprint at a position offset from objects already in the bowl, rather than always at the bowl's exact center.\"}\n]\n```\n"
+}

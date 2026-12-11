@@ -1,0 +1,9 @@
+def program(robot):
+    objects = robot.objects()
+    for bowl in objects:
+        if bowl.category == "bowl" and "blue" in bowl.description:
+            for block in objects:
+                if block.category == "block" and "yellow" in block.description:
+                    robot.grasp(block)
+                    robot.place_on(bowl)
+            return

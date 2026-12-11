@@ -1,0 +1,36 @@
+def program(robot):
+    objects = robot.objects()
+    plate = next(o for o in objects if o.category == "plate")
+    mug = min(
+        (o for o in objects if o.category == "mug"
+         and "white" in o.description.lower().split()),
+        key=lambda o: o.description.strip().lower() != "white mug",
+    )
+    robot.grasp(mug)
+    robot.place_on(plate)
+
+    px, py, _ = plate.pos
+    objects = robot.objects()
+    pudding = next(o for o in objects if "chocolate pudding" in o.description.lower())
+    dx, dy, _ = pudding.size
+    spots = []
+
+    for offset in (0, -0.03, 0.03, -0.06, 0.06, -0.09, 0.09):
+        if abs(offset) >= (plate.size[0] + dx) / 2:
+            continue
+        x = px + offset
+        y = py - (plate.size[1] + dy) / 2 - 0.015
+        blocked = []
+        for obj in objects:
+            ox, oy, _ = obj.pos
+            if obj is not pudding and abs(x - ox) < (dx + obj.size[0]) / 2 + 0.015:
+                clearance = (dy + obj.size[1]) / 2 + 0.015
+                blocked.append((oy + clearance, oy - clearance))
+        for upper, lower in sorted(blocked, reverse=True):
+            if lower < y < upper:
+                y = lower
+        spots.append((py - y + 2 * abs(offset), x, y))
+
+    _, x, y = min(spots)
+    robot.grasp(pudding)
+    robot.place_at(x, y)

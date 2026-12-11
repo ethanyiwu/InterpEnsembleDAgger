@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "Yellow blocks",
+   "reading": "Pick every object categorized as a block whose dominant color is yellow and place it inside the blue bowl."
+  },
+  {
+   "name": "Yellow or orange blocks",
+   "reading": "Pick every object categorized as a block whose dominant color is yellow, gold, or orange and place it inside the blue bowl."
+  },
+  {
+   "name": "Broad solar colors",
+   "reading": "Pick every object categorized as a block whose dominant color is yellow, gold, orange, or red and place it inside the blue bowl."
+  },
+  {
+   "name": "Block-shaped objects",
+   "reading": "Pick every yellow object with a solid block-like shape, regardless of its assigned category, and place it inside the blue bowl."
+  },
+  {
+   "name": "Complete containment",
+   "reading": "Pick every yellow object categorized as a block and place it entirely within the blue bowl's interior, below the rim."
+  },
+  {
+   "name": "Interior support",
+   "reading": "Pick every yellow object categorized as a block and place it resting inside the blue bowl, allowing it to protrude above the rim."
+  }
+ ],
+ "raw": "[\n  {\n    \"name\": \"Yellow blocks\",\n    \"reading\": \"Pick every object categorized as a block whose dominant color is yellow and place it inside the blue bowl.\"\n  },\n  {\n    \"name\": \"Yellow or orange blocks\",\n    \"reading\": \"Pick every object categorized as a block whose dominant color is yellow, gold, or orange and place it inside the blue bowl.\"\n  },\n  {\n    \"name\": \"Broad solar colors\",\n    \"reading\": \"Pick every object categorized as a block whose dominant color is yellow, gold, orange, or red and place it inside the blue bowl.\"\n  },\n  {\n    \"name\": \"Block-shaped objects\",\n    \"reading\": \"Pick every yellow object with a solid block-like shape, regardless of its assigned category, and place it inside the blue bowl.\"\n  },\n  {\n    \"name\": \"Complete containment\",\n    \"reading\": \"Pick every yellow object categorized as a block and place it entirely within the blue bowl's interior, below the rim.\"\n  },\n  {\n    \"name\": \"Interior support\",\n    \"reading\": \"Pick every yellow object categorized as a block and place it resting inside the blue bowl, allowing it to protrude above the rim.\"\n  }\n]"
+}

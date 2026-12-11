@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "max-x robot frame",
+   "reading": "Pick the black bowl with the largest x coordinate (farthest forward from the robot along its forward axis) and place it on the plate."
+  },
+  {
+   "name": "min-x viewer frame",
+   "reading": "Treat 'back' from the viewpoint of an observer facing the robot, so pick the black bowl with the smallest x coordinate and place it on the plate."
+  },
+  {
+   "name": "farthest radial distance",
+   "reading": "Pick the black bowl with the greatest horizontal Euclidean distance from the robot base (origin) and place it on the plate."
+  },
+  {
+   "name": "behind the plate",
+   "reading": "Among black bowls whose x is greater than the plate's x (behind the plate), pick the one nearest the plate and place it on the plate."
+  },
+  {
+   "name": "nearest the cabinet",
+   "reading": "Treat 'the back' as the side of the table where the cabinet stands, and pick the black bowl closest to the cabinet to place on the plate."
+  },
+  {
+   "name": "all back-half bowls",
+   "reading": "Pick every black bowl whose x exceeds the mean x of all bowls (the back region of the table) and place each on the plate."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"max-x robot frame\", \"reading\": \"Pick the black bowl with the largest x coordinate (farthest forward from the robot along its forward axis) and place it on the plate.\"},\n  {\"name\": \"min-x viewer frame\", \"reading\": \"Treat 'back' from the viewpoint of an observer facing the robot, so pick the black bowl with the smallest x coordinate and place it on the plate.\"},\n  {\"name\": \"farthest radial distance\", \"reading\": \"Pick the black bowl with the greatest horizontal Euclidean distance from the robot base (origin) and place it on the plate.\"},\n  {\"name\": \"behind the plate\", \"reading\": \"Among black bowls whose x is greater than the plate's x (behind the plate), pick the one nearest the plate and place it on the plate.\"},\n  {\"name\": \"nearest the cabinet\", \"reading\": \"Treat 'the back' as the side of the table where the cabinet stands, and pick the black bowl closest to the cabinet to place on the plate.\"},\n  {\"name\": \"all back-half bowls\", \"reading\": \"Pick every black bowl whose x exceeds the mean x of all bowls (the back region of the table) and place each on the plate.\"}\n]\n```\n"
+}

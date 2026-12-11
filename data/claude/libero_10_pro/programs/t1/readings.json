@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "description match, basket center",
+   "reading": "Pick the single object whose description contains 'cream cheese' and the single object whose description contains 'butter', and place each one at the basket's center position, slightly above its bottom."
+  },
+  {
+   "name": "category-first match",
+   "reading": "Identify the cream cheese by category 'cream_cheese' and the butter by category, falling back to the description only when no category contains 'butter', then place both at the basket center."
+  },
+  {
+   "name": "all instances",
+   "reading": "Pick every object whose description or category matches 'cream cheese' and every object that matches 'butter', even if there are several of each, and place all of them in the basket."
+  },
+  {
+   "name": "nearest to basket among duplicates",
+   "reading": "If several objects match 'cream cheese' or 'butter', choose for each term the match with the smallest horizontal (x-y) Euclidean distance to the basket center, then place it in the basket."
+  },
+  {
+   "name": "nearest to robot among duplicates",
+   "reading": "If several objects match a term, choose for each term the match closest to the robot base or gripper (smallest distance from the origin), then place it in the basket."
+  },
+  {
+   "name": "side-by-side placement",
+   "reading": "Place the two items at separate, non-overlapping spots inside the basket, offset along its longer horizontal axis from the center, so that neither item is stacked on the other."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"description match, basket center\", \"reading\": \"Pick the single object whose description contains 'cream cheese' and the single object whose description contains 'butter', and place each one at the basket's center position, slightly above its bottom.\"},\n  {\"name\": \"category-first match\", \"reading\": \"Identify the cream cheese by category 'cream_cheese' and the butter by category, falling back to the description only when no category contains 'butter', then place both at the basket center.\"},\n  {\"name\": \"all instances\", \"reading\": \"Pick every object whose description or category matches 'cream cheese' and every object that matches 'butter', even if there are several of each, and place all of them in the basket.\"},\n  {\"name\": \"nearest to basket among duplicates\", \"reading\": \"If several objects match 'cream cheese' or 'butter', choose for each term the match with the smallest horizontal (x-y) Euclidean distance to the basket center, then place it in the basket.\"},\n  {\"name\": \"nearest to robot among duplicates\", \"reading\": \"If several objects match a term, choose for each term the match closest to the robot base or gripper (smallest distance from the origin), then place it in the basket.\"},\n  {\"name\": \"side-by-side placement\", \"reading\": \"Place the two items at separate, non-overlapping spots inside the basket, offset along its longer horizontal axis from the center, so that neither item is stacked on the other.\"}\n]\n```\n"
+}

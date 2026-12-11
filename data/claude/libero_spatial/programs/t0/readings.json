@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "segment-distance",
+   "reading": "Pick the black bowl whose center has the smallest perpendicular distance to the line segment joining the plate and ramekin centers (projection clamped to the segment), and place it centered on the plate."
+  },
+  {
+   "name": "midpoint-nearest",
+   "reading": "Pick the black bowl whose center is closest in 3D Euclidean distance to the midpoint of the plate and ramekin centers, and place it centered on the plate."
+  },
+  {
+   "name": "y-axis-between",
+   "reading": "Pick the black bowl whose y-coordinate lies between the plate's and ramekin's y-coordinates (ties broken by closeness to the midpoint), treating 'between' as the left-right axis only, and place it on the plate."
+  },
+  {
+   "name": "x-axis-between",
+   "reading": "Pick the black bowl whose x-coordinate lies between the plate's and ramekin's x-coordinates (ties broken by closeness to the midpoint), treating 'between' as the forward-back axis only, and place it on the plate."
+  },
+  {
+   "name": "sum-of-distances",
+   "reading": "Pick the black bowl minimizing the sum of its center distances to the plate and the ramekin, and place it centered on the plate."
+  },
+  {
+   "name": "any-bowl-category",
+   "reading": "Treat 'black bowl' as any object of category bowl regardless of description/color, pick the one nearest the line segment between plate and ramekin centers, and place it on the plate."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"segment-distance\", \"reading\": \"Pick the black bowl whose center has the smallest perpendicular distance to the line segment joining the plate and ramekin centers (projection clamped to the segment), and place it centered on the plate.\"},\n  {\"name\": \"midpoint-nearest\", \"reading\": \"Pick the black bowl whose center is closest in 3D Euclidean distance to the midpoint of the plate and ramekin centers, and place it centered on the plate.\"},\n  {\"name\": \"y-axis-between\", \"reading\": \"Pick the black bowl whose y-coordinate lies between the plate's and ramekin's y-coordinates (ties broken by closeness to the midpoint), treating 'between' as the left-right axis only, and place it on the plate.\"},\n  {\"name\": \"x-axis-between\", \"reading\": \"Pick the black bowl whose x-coordinate lies between the plate's and ramekin's x-coordinates (ties broken by closeness to the midpoint), treating 'between' as the forward-back axis only, and place it on the plate.\"},\n  {\"name\": \"sum-of-distances\", \"reading\": \"Pick the black bowl minimizing the sum of its center distances to the plate and the ramekin, and place it centered on the plate.\"},\n  {\"name\": \"any-bowl-category\", \"reading\": \"Treat 'black bowl' as any object of category bowl regardless of description/color, pick the one nearest the line segment between plate and ramekin centers, and place it on the plate.\"}\n]\n```\n"
+}

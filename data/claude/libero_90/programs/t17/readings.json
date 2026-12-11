@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "x-axis, back=far",
+   "reading": "Order the black bowls by x; the bowl with the median x is the middle one, and it is placed on the bowl with the largest x (farthest forward from the robot)."
+  },
+  {
+   "name": "x-axis, back=near",
+   "reading": "Order the black bowls by x; the bowl with the median x is the middle one, and it is placed on the bowl with the smallest x (the back taken as nearest the robot or viewer)."
+  },
+  {
+   "name": "middle=closest to centroid",
+   "reading": "The middle bowl is the black bowl whose (x, y) position is closest to the centroid of all black bowls, and it is placed on the remaining black bowl with the largest x."
+  },
+  {
+   "name": "middle along y",
+   "reading": "The middle bowl is the black bowl with the median y (middle in the left-right direction), and it is placed on the remaining black bowl with the largest x."
+  },
+  {
+   "name": "distance from robot",
+   "reading": "Rank the black bowls by Euclidean distance from the robot base; the bowl with the median distance is placed on the bowl with the greatest distance."
+  },
+  {
+   "name": "middle=closest to table center",
+   "reading": "The middle bowl is the black bowl closest to the center of the workspace or table, and it is placed on the remaining black bowl with the largest x."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"x-axis, back=far\", \"reading\": \"Order the black bowls by x; the bowl with the median x is the middle one, and it is placed on the bowl with the largest x (farthest forward from the robot).\"},\n  {\"name\": \"x-axis, back=near\", \"reading\": \"Order the black bowls by x; the bowl with the median x is the middle one, and it is placed on the bowl with the smallest x (the back taken as nearest the robot or viewer).\"},\n  {\"name\": \"middle=closest to centroid\", \"reading\": \"The middle bowl is the black bowl whose (x, y) position is closest to the centroid of all black bowls, and it is placed on the remaining black bowl with the largest x.\"},\n  {\"name\": \"middle along y\", \"reading\": \"The middle bowl is the black bowl with the median y (middle in the left-right direction), and it is placed on the remaining black bowl with the largest x.\"},\n  {\"name\": \"distance from robot\", \"reading\": \"Rank the black bowls by Euclidean distance from the robot base; the bowl with the median distance is placed on the bowl with the greatest distance.\"},\n  {\"name\": \"middle=closest to table center\", \"reading\": \"The middle bowl is the black bowl closest to the center of the workspace or table, and it is placed on the remaining black bowl with the largest x.\"}\n]\n```\n"
+}

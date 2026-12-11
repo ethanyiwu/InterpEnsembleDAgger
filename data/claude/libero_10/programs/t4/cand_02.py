@@ -1,0 +1,19 @@
+def program(robot):
+    objs = robot.objects()
+    plates = sorted([o for o in objs if o.category == "plate"], key=lambda o: o.pos[1])
+    left_plate, right_plate = plates[-1], plates[0]
+
+    def find(desc):
+        return next(o for o in objs if o.description == desc)
+
+    def move(obj, target):
+        for _ in range(3):
+            try:
+                robot.grasp(obj)
+                break
+            except PrimitiveError:
+                continue
+        robot.place_on(target)
+
+    move(find("white mug"), left_plate)
+    move(find("yellow and white mug"), right_plate)

@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "robot-frame left/right, move stack",
+   "reading": "The left bowl is the one with the larger y (robot's left) and the right bowl is the one with the smaller y; pick the left bowl, place it on top of the right bowl, then grasp the bottom (right) bowl and carry the stacked pair into the tray."
+  },
+  {
+   "name": "viewer-facing frame",
+   "reading": "Left and right are judged from an observer facing the robot across the table, so the left bowl is the one with the smaller y and the right bowl is the one with the larger y; stack the smaller-y bowl on the larger-y bowl and move the stack into the tray."
+  },
+  {
+   "name": "tray-first ordering",
+   "reading": "Using robot-frame left/right, first place the right (smaller-y) bowl in the tray, then place the left (larger-y) bowl on top of it inside the tray, so the stack is built in the tray rather than moved as a unit."
+  },
+  {
+   "name": "extreme bowls among many",
+   "reading": "When more than two bowls are present, the left bowl is the bowl with the maximum y and the right bowl is the bowl with the minimum y among all bowls, and only those two are stacked and moved to the tray."
+  },
+  {
+   "name": "relative to scene center",
+   "reading": "The left bowl is a bowl lying on the left half of the workspace (y > 0, or y greater than the table/scene center) and the right bowl is one on the right half (y < center), choosing the bowl closest to each half's side if several qualify."
+  },
+  {
+   "name": "broad bowl category",
+   "reading": "Any concave bowl-like container (category bowl, or descriptions such as basin, dish, or mug-like bowl) counts as a bowl, and the left and right ones by robot-frame y are stacked and moved into the tray."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"robot-frame left/right, move stack\", \"reading\": \"The left bowl is the one with the larger y (robot's left) and the right bowl is the one with the smaller y; pick the left bowl, place it on top of the right bowl, then grasp the bottom (right) bowl and carry the stacked pair into the tray.\"},\n  {\"name\": \"viewer-facing frame\", \"reading\": \"Left and right are judged from an observer facing the robot across the table, so the left bowl is the one with the smaller y and the right bowl is the one with the larger y; stack the smaller-y bowl on the larger-y bowl and move the stack into the tray.\"},\n  {\"name\": \"tray-first ordering\", \"reading\": \"Using robot-frame left/right, first place the right (smaller-y) bowl in the tray, then place the left (larger-y) bowl on top of it inside the tray, so the stack is built in the tray rather than moved as a unit.\"},\n  {\"name\": \"extreme bowls among many\", \"reading\": \"When more than two bowls are present, the left bowl is the bowl with the maximum y and the right bowl is the bowl with the minimum y among all bowls, and only those two are stacked and moved to the tray.\"},\n  {\"name\": \"relative to scene center\", \"reading\": \"The left bowl is a bowl lying on the left half of the workspace (y > 0, or y greater than the table/scene center) and the right bowl is one on the right half (y < center), choosing the bowl closest to each half's side if several qualify.\"},\n  {\"name\": \"broad bowl category\", \"reading\": \"Any concave bowl-like container (category bowl, or descriptions such as basin, dish, or mug-like bowl) counts as a bowl, and the left and right ones by robot-frame y are stacked and moved into the tray.\"}\n]\n```\n"
+}

@@ -1,0 +1,17 @@
+{
+ "readings": [
+  {
+   "name": "Blue blocks",
+   "reading": "Pick up every object categorized as a block and described as blue, and place each inside the yellow bowl."
+  },
+  {
+   "name": "Blue and blue-green blocks",
+   "reading": "Pick up every object categorized as a block and described as blue, cyan, turquoise, or teal, and place each inside the yellow bowl."
+  },
+  {
+   "name": "Blue and green blocks",
+   "reading": "Pick up every object categorized as a block and described as blue, cyan, turquoise, teal, or green, and place each inside the yellow bowl."
+  }
+ ],
+ "raw": "[\n  {\n    \"name\": \"Blue blocks\",\n    \"reading\": \"Pick up every object categorized as a block and described as blue, and place each inside the yellow bowl.\"\n  },\n  {\n    \"name\": \"Blue and blue-green blocks\",\n    \"reading\": \"Pick up every object categorized as a block and described as blue, cyan, turquoise, or teal, and place each inside the yellow bowl.\"\n  },\n  {\n    \"name\": \"Blue and green blocks\",\n    \"reading\": \"Pick up every object categorized as a block and described as blue, cyan, turquoise, teal, or green, and place each inside the yellow bowl.\"\n  }\n]"
+}

@@ -1,0 +1,25 @@
+{
+ "readings": [
+  {
+   "name": "Conventional breakfast foods",
+   "reading": "Pick foods and drinks conventionally consumed at breakfast, including their packaging, and place each object wholly inside the basket."
+  },
+  {
+   "name": "Breakfast ingredients included",
+   "reading": "Pick conventional breakfast foods, drinks, and ingredients commonly used to prepare breakfast, and place each object wholly inside the basket."
+  },
+  {
+   "name": "Broad breakfast possibilities",
+   "reading": "Pick any food or drink reasonably usable as a breakfast meal or component, even if not conventionally associated with breakfast, and place each object wholly inside the basket."
+  },
+  {
+   "name": "Breakfast supplies",
+   "reading": "Pick conventional breakfast foods and drinks together with dishes, utensils, and serving accessories used for breakfast, and place each object wholly inside the basket."
+  },
+  {
+   "name": "Center-based containment",
+   "reading": "Pick conventional breakfast foods and drinks, including their packaging, and place each object's center inside the basket's interior even if part of the object protrudes."
+  }
+ ],
+ "raw": "[\n  {\n    \"name\": \"Conventional breakfast foods\",\n    \"reading\": \"Pick foods and drinks conventionally consumed at breakfast, including their packaging, and place each object wholly inside the basket.\"\n  },\n  {\n    \"name\": \"Breakfast ingredients included\",\n    \"reading\": \"Pick conventional breakfast foods, drinks, and ingredients commonly used to prepare breakfast, and place each object wholly inside the basket.\"\n  },\n  {\n    \"name\": \"Broad breakfast possibilities\",\n    \"reading\": \"Pick any food or drink reasonably usable as a breakfast meal or component, even if not conventionally associated with breakfast, and place each object wholly inside the basket.\"\n  },\n  {\n    \"name\": \"Breakfast supplies\",\n    \"reading\": \"Pick conventional breakfast foods and drinks together with dishes, utensils, and serving accessories used for breakfast, and place each object wholly inside the basket.\"\n  },\n  {\n    \"name\": \"Center-based containment\",\n    \"reading\": \"Pick conventional breakfast foods and drinks, including their packaging, and place each object's center inside the basket's interior even if part of the object protrudes.\"\n  }\n]"
+}

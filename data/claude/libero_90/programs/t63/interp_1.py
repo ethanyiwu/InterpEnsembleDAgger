@@ -1,0 +1,9 @@
+def program(robot):
+    objs = robot.objects()
+    bowls = sorted([o for o in objs if o.category == "bowl"], key=lambda o: o.pos[1])
+    tray = next(o for o in objs if o.category == "tray")
+    left, right = bowls[0], bowls[-1]
+    robot.grasp(left)
+    robot.place_on(right)
+    robot.grasp(right)
+    robot.place_on(tray)

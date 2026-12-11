@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "exact green only",
+   "reading": "Pick up every block whose color is exactly 'green' (forest = green) and place each in the pink bowl."
+  },
+  {
+   "name": "dark green shades",
+   "reading": "Pick up only blocks whose color is a dark/deep green shade (e.g. forest, dark green, olive-green), excluding light or bright greens like lime, and place them in the pink bowl."
+  },
+  {
+   "name": "green family broad",
+   "reading": "Pick up every block in the green hue family, including near-greens such as teal, olive, or lime, and place them in the pink bowl."
+  },
+  {
+   "name": "nature/forest palette",
+   "reading": "Pick up every block with a color associated with a forest (greens plus earthy browns), and place them in the pink bowl."
+  },
+  {
+   "name": "plural requires all matches",
+   "reading": "Pick up all blocks matching green, and if only one exists move just that one into the pink bowl."
+  },
+  {
+   "name": "single closest match",
+   "reading": "Pick up only the single block whose color is closest to forest green and place it in the pink bowl."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"exact green only\", \"reading\": \"Pick up every block whose color is exactly 'green' (forest = green) and place each in the pink bowl.\"},\n  {\"name\": \"dark green shades\", \"reading\": \"Pick up only blocks whose color is a dark/deep green shade (e.g. forest, dark green, olive-green), excluding light or bright greens like lime, and place them in the pink bowl.\"},\n  {\"name\": \"green family broad\", \"reading\": \"Pick up every block in the green hue family, including near-greens such as teal, olive, or lime, and place them in the pink bowl.\"},\n  {\"name\": \"nature/forest palette\", \"reading\": \"Pick up every block with a color associated with a forest (greens plus earthy browns), and place them in the pink bowl.\"},\n  {\"name\": \"plural requires all matches\", \"reading\": \"Pick up all blocks matching green, and if only one exists move just that one into the pink bowl.\"},\n  {\"name\": \"single closest match\", \"reading\": \"Pick up only the single block whose color is closest to forest green and place it in the pink bowl.\"}\n]\n```\n"
+}

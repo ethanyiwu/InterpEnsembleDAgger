@@ -1,0 +1,26 @@
+def program(robot):
+    objs = robot.objects()
+    bowls = [o for o in objs if o.category == "bowl" and "black" in o.description.lower()] or \
+            [o for o in objs if o.category == "bowl"]
+    others = [o for o in objs if o.category != "bowl"]
+
+    def between(b):
+        for i in range(len(others)):
+            for j in range(i + 1, len(others)):
+                a, c = others[i].pos, others[j].pos
+                mx, my = (a[0] + c[0]) / 2, (a[1] + c[1]) / 2
+                if math.hypot(b.pos[0] - mx, b.pos[1] - my) < 0.05:
+                    return True
+        return False
+
+    cands = [b for b in bowls if not between(b)] or bowls
+    bowl = min(cands, key=lambda o: math.hypot(o.pos[0], o.pos[1]))
+    plate = next(o for o in objs if o.category == "plate")
+    for attempt in range(3):
+        try:
+            robot.grasp(bowl)
+            break
+        except PrimitiveError:
+            if attempt == 2:
+                raise
+    robot.place_on(plate)

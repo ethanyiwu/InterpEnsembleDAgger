@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "closest to scene centroid",
+   "reading": "Pick the black bowl whose (x, y) position is nearest, by Euclidean distance, to the centroid of all object positions on the table, and place it on the plate."
+  },
+  {
+   "name": "closest to table origin",
+   "reading": "Pick the black bowl whose (x, y) position is nearest to the table's fixed center coordinate (0, 0), and place it on the plate."
+  },
+  {
+   "name": "centered along lateral axis only",
+   "reading": "Pick the black bowl with the smallest |y| (closest to the table's left-right midline), ignoring forward/back offset, and place it on the plate."
+  },
+  {
+   "name": "centered along depth axis only",
+   "reading": "Pick the black bowl with the smallest |x| (closest to the table's front-back midline), ignoring left/right offset, and place it on the plate."
+  },
+  {
+   "name": "bounding-box center region",
+   "reading": "Pick the black bowl lying inside the central region of the bounding box enclosing all objects (e.g. the middle third in both x and y), and place it on the plate."
+  },
+  {
+   "name": "any bowl category",
+   "reading": "Treat 'black bowl' as any object with category=bowl regardless of color description, choose the one nearest the table center (0, 0), and place it on the plate."
+  }
+ ],
+ "raw": "[\n{\"name\": \"closest to scene centroid\", \"reading\": \"Pick the black bowl whose (x, y) position is nearest, by Euclidean distance, to the centroid of all object positions on the table, and place it on the plate.\"},\n{\"name\": \"closest to table origin\", \"reading\": \"Pick the black bowl whose (x, y) position is nearest to the table's fixed center coordinate (0, 0), and place it on the plate.\"},\n{\"name\": \"centered along lateral axis only\", \"reading\": \"Pick the black bowl with the smallest |y| (closest to the table's left-right midline), ignoring forward/back offset, and place it on the plate.\"},\n{\"name\": \"centered along depth axis only\", \"reading\": \"Pick the black bowl with the smallest |x| (closest to the table's front-back midline), ignoring left/right offset, and place it on the plate.\"},\n{\"name\": \"bounding-box center region\", \"reading\": \"Pick the black bowl lying inside the central region of the bounding box enclosing all objects (e.g. the middle third in both x and y), and place it on the plate.\"},\n{\"name\": \"any bowl category\", \"reading\": \"Treat 'black bowl' as any object with category=bowl regardless of color description, choose the one nearest the table center (0, 0), and place it on the plate.\"}\n]\n"
+}

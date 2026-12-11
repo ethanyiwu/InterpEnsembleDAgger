@@ -1,0 +1,21 @@
+{
+ "readings": [
+  {
+   "name": "One package of each, supported inside",
+   "reading": "Pick one package of alphabet soup and one package of tomato sauce and place both in the same basket with their bases inside and supported by its interior, allowing them to protrude above the rim."
+  },
+  {
+   "name": "Complete containment",
+   "reading": "Pick one package of alphabet soup and one package of tomato sauce and place both entirely within the same basket's interior, with no part extending beyond its sides or above its rim."
+  },
+  {
+   "name": "Center-based containment",
+   "reading": "Pick one package of alphabet soup and one package of tomato sauce and place both so that their center points lie within the same basket's interior volume."
+  },
+  {
+   "name": "All matching packages",
+   "reading": "Pick every package containing alphabet soup or tomato sauce and place them all in the same basket with their bases inside and supported by its interior, allowing protrusion above the rim."
+  }
+ ],
+ "raw": "(from the new-prompt check, 2026-12-10)"
+}

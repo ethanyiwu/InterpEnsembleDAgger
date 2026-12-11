@@ -1,0 +1,66 @@
+{
+ "gpt": {
+  "LIBERO-Spatial": {
+   "tasks": 5,
+   "p_wrong": 2,
+   "all_identical": 0,
+   "mean_share_identical": 0.6
+  },
+  "LIBERO-10": {
+   "tasks": 5,
+   "p_wrong": 2,
+   "all_identical": 1,
+   "mean_share_identical": 0.9800000000000001
+  },
+  "LIBERO-90": {
+   "tasks": 13,
+   "p_wrong": 13,
+   "all_identical": 9,
+   "mean_share_identical": 0.9153846153846155
+  },
+  "LIBERO-Object": {
+   "tasks": 6,
+   "p_wrong": 1,
+   "all_identical": 1,
+   "mean_share_identical": 0.8833333333333333
+  },
+  "CaP tabletop": {
+   "tasks": 7,
+   "p_wrong": 2,
+   "all_identical": 1,
+   "mean_share_identical": 0.9428571428571428
+  }
+ },
+ "claude": {
+  "LIBERO-Spatial": {
+   "tasks": 5,
+   "p_wrong": 1,
+   "all_identical": 1,
+   "mean_share_identical": 0.64
+  },
+  "LIBERO-10": {
+   "tasks": 5,
+   "p_wrong": 2,
+   "all_identical": 1,
+   "mean_share_identical": 0.8800000000000001
+  },
+  "LIBERO-90": {
+   "tasks": 13,
+   "p_wrong": 11,
+   "all_identical": 8,
+   "mean_share_identical": 0.9307692307692308
+  },
+  "LIBERO-Object": {
+   "tasks": 6,
+   "p_wrong": 3,
+   "all_identical": 2,
+   "mean_share_identical": 0.9166666666666666
+  },
+  "CaP tabletop": {
+   "tasks": 7,
+   "p_wrong": 4,
+   "all_identical": 2,
+   "mean_share_identical": 0.9285714285714286
+  }
+ }
+}

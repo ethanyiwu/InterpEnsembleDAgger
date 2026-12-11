@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "robot-frame rightmost",
+   "reading": "Pick the single mug described as yellow and white and place it on the plate with the smallest y coordinate (rightmost from the robot's viewpoint, where +y is left)."
+  },
+  {
+   "name": "viewer-facing-robot frame",
+   "reading": "Pick the yellow and white mug and place it on the plate with the largest y coordinate, treating 'right' from the perspective of a person facing the robot across the table."
+  },
+  {
+   "name": "right relative to the mug",
+   "reading": "Pick the yellow and white mug and place it on the plate nearest to the mug among plates whose y coordinate is less than the mug's y coordinate, so 'right' means to the right of the mug."
+  },
+  {
+   "name": "angular bearing from robot",
+   "reading": "Pick the yellow and white mug and place it on the plate with the most clockwise bearing, atan2(y, x), measured from the robot base, rather than the plate with the smallest raw y value."
+  },
+  {
+   "name": "right half of workspace",
+   "reading": "Pick the yellow and white mug and place it on the plate in the right half of the workspace (y < 0) that is closest to the mug, rather than the extreme rightmost plate."
+  },
+  {
+   "name": "two mugs: yellow one and white one",
+   "reading": "Read 'yellow and white' as two separate objects: pick both the yellow mug and the white mug, and place each on the rightmost plate (smallest y) in the robot frame."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"robot-frame rightmost\", \"reading\": \"Pick the single mug described as yellow and white and place it on the plate with the smallest y coordinate (rightmost from the robot's viewpoint, where +y is left).\"},\n  {\"name\": \"viewer-facing-robot frame\", \"reading\": \"Pick the yellow and white mug and place it on the plate with the largest y coordinate, treating 'right' from the perspective of a person facing the robot across the table.\"},\n  {\"name\": \"right relative to the mug\", \"reading\": \"Pick the yellow and white mug and place it on the plate nearest to the mug among plates whose y coordinate is less than the mug's y coordinate, so 'right' means to the right of the mug.\"},\n  {\"name\": \"angular bearing from robot\", \"reading\": \"Pick the yellow and white mug and place it on the plate with the most clockwise bearing, atan2(y, x), measured from the robot base, rather than the plate with the smallest raw y value.\"},\n  {\"name\": \"right half of workspace\", \"reading\": \"Pick the yellow and white mug and place it on the plate in the right half of the workspace (y < 0) that is closest to the mug, rather than the extreme rightmost plate.\"},\n  {\"name\": \"two mugs: yellow one and white one\", \"reading\": \"Read 'yellow and white' as two separate objects: pick both the yellow mug and the white mug, and place each on the rightmost plate (smallest y) in the robot frame.\"}\n]\n```\n"
+}

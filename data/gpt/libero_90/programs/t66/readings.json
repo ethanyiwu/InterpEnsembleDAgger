@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "Robot-rightmost center",
+   "reading": "Pick a mug with a predominantly red body and center its base on the plate whose center has the smallest y coordinate, treating the supplied axes as the robot's frame."
+  },
+  {
+   "name": "Opposite observer's right",
+   "reading": "Pick a mug with a predominantly red body and center its base on the plate whose center has the largest y coordinate, interpreting right from an observer facing the robot."
+  },
+  {
+   "name": "Nearest plate to the mug's right",
+   "reading": "Pick a mug with a predominantly red body and center its base on the plate nearest to it by Euclidean distance in the xy plane among plates whose centers have smaller y coordinates than the mug's center."
+  },
+  {
+   "name": "Rightmost bounding-box edge",
+   "reading": "Pick a mug with a predominantly red body and center its base on the plate with the smallest value of center y minus half its bounding-box size along y."
+  },
+  {
+   "name": "Anywhere fully supported",
+   "reading": "Pick a mug with a predominantly red body and place it anywhere on the plate with the smallest center y coordinate where its entire base footprint is supported by the plate."
+  },
+  {
+   "name": "Red on any component",
+   "reading": "Treat any mug with a red component, including only a red handle or decoration, as eligible and center the chosen mug's base on the plate with the smallest center y coordinate."
+  }
+ ],
+ "raw": "(from the new-prompt check, 2026-12-10)"
+}

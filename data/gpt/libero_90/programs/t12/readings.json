@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "Away from the robot",
+   "reading": "Pick the black bowl whose center has the greatest x coordinate, treating forward away from the robot as the back of the table, and place it centered on and supported by the plate."
+  },
+  {
+   "name": "Robot-relative rear",
+   "reading": "Pick the black bowl whose center has the smallest x coordinate, interpreting back as the robot's rearward direction, and place it centered on and supported by the plate."
+  },
+  {
+   "name": "Viewer-relative back",
+   "reading": "Pick the black bowl whose center lies farthest along the viewer's viewing direction projected onto the tabletop, and place it centered on and supported by the plate."
+  },
+  {
+   "name": "Cabinet marks the back",
+   "reading": "Treat the cabinet as marking the back of the scene, pick the black bowl whose center is closest to the cabinet's footprint in horizontal Euclidean distance, and place it centered on and supported by the plate."
+  },
+  {
+   "name": "Backmost bounding edge",
+   "reading": "Pick the black bowl whose bounding box extends farthest in the positive x direction, rather than comparing object centers, and place it centered on and supported by the plate."
+  },
+  {
+   "name": "Support without centering",
+   "reading": "Pick the black bowl whose center has the greatest x coordinate and place it at any position where the plate stably supports it, without requiring their horizontal centers to coincide."
+  }
+ ],
+ "raw": "(from the new-prompt check, 2026-12-10)"
+}

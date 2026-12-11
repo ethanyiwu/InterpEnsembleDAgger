@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "robot-frame leftmost plate, exact white mug",
+   "reading": "Pick the mug whose description is exactly 'white mug' and place it on the plate with the largest y-coordinate (leftmost in the robot's frame, +y = left)."
+  },
+  {
+   "name": "viewer-frame left (facing robot)",
+   "reading": "Pick the mug described exactly as 'white mug' and place it on the plate with the smallest y-coordinate, treating 'left' from the perspective of a person standing opposite the robot and facing it."
+  },
+  {
+   "name": "any mug containing white",
+   "reading": "Treat any mug whose description includes 'white' (e.g., 'yellow and white mug') as a candidate, choose the candidate closest to the target plate, and place it on the plate with the largest y-coordinate."
+  },
+  {
+   "name": "left relative to the mug",
+   "reading": "Pick the exact 'white mug' and place it on the nearest plate whose center has a greater y-coordinate than the mug's center, i.e., the plate to the mug's left."
+  },
+  {
+   "name": "angular bearing from robot base",
+   "reading": "Pick the exact 'white mug' and place it on the plate with the largest bearing angle atan2(y, x) from the robot base, so 'left' is measured by direction rather than raw lateral offset."
+  },
+  {
+   "name": "leftmost bounding-box edge",
+   "reading": "Pick the exact 'white mug' and place it on the plate whose bounding box extends farthest in +y (center y plus half its y-size), rather than comparing centers."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"robot-frame leftmost plate, exact white mug\", \"reading\": \"Pick the mug whose description is exactly 'white mug' and place it on the plate with the largest y-coordinate (leftmost in the robot's frame, +y = left).\"},\n  {\"name\": \"viewer-frame left (facing robot)\", \"reading\": \"Pick the mug described exactly as 'white mug' and place it on the plate with the smallest y-coordinate, treating 'left' from the perspective of a person standing opposite the robot and facing it.\"},\n  {\"name\": \"any mug containing white\", \"reading\": \"Treat any mug whose description includes 'white' (e.g., 'yellow and white mug') as a candidate, choose the candidate closest to the target plate, and place it on the plate with the largest y-coordinate.\"},\n  {\"name\": \"left relative to the mug\", \"reading\": \"Pick the exact 'white mug' and place it on the nearest plate whose center has a greater y-coordinate than the mug's center, i.e., the plate to the mug's left.\"},\n  {\"name\": \"angular bearing from robot base\", \"reading\": \"Pick the exact 'white mug' and place it on the plate with the largest bearing angle atan2(y, x) from the robot base, so 'left' is measured by direction rather than raw lateral offset.\"},\n  {\"name\": \"leftmost bounding-box edge\", \"reading\": \"Pick the exact 'white mug' and place it on the plate whose bounding box extends farthest in +y (center y plus half its y-size), rather than comparing centers.\"}\n]\n```\n"
+}

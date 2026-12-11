@@ -1,0 +1,17 @@
+{
+ "readings": [
+  {
+   "name": "Whole packages, fully inside",
+   "reading": "Pick up the cream cheese box and the butter together with its packaging, if any, and place both entirely within the basket's interior."
+  },
+  {
+   "name": "Butter itself",
+   "reading": "Pick up the cream cheese box and the butter itself, removing any butter packaging, and place both entirely within the basket's interior."
+  },
+  {
+   "name": "Centers inside",
+   "reading": "Pick up the cream cheese box and the butter together with its packaging, if any, and place them so each object's center lies inside the basket, allowing parts to protrude."
+  }
+ ],
+ "raw": "(from the new-prompt check, 2026-12-10)"
+}

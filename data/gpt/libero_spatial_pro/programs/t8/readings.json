@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "Nearest horizontal center",
+   "reading": "Among black objects categorized as bowls, pick the one minimizing horizontal center-to-center distance to the plate and place it centered on the plate."
+  },
+  {
+   "name": "Nearest footprint edge",
+   "reading": "Among black objects categorized as bowls, pick the one minimizing the shortest distance between its horizontal bounding-box footprint and the plate's footprint and place it centered on the plate."
+  },
+  {
+   "name": "Nearest in three dimensions",
+   "reading": "Among black objects categorized as bowls, pick the one minimizing three-dimensional center-to-center distance to the plate and place it centered on the plate."
+  },
+  {
+   "name": "Beside excludes overlap",
+   "reading": "Among black objects categorized as bowls whose horizontal footprints do not overlap the plate's footprint, pick the one minimizing horizontal center-to-center distance to the plate and place it centered on the plate."
+  },
+  {
+   "name": "Broad bowl category",
+   "reading": "Among black bowl-shaped vessels, including ramekins regardless of their assigned category, pick the one minimizing horizontal center-to-center distance to the plate and place it centered on the plate."
+  },
+  {
+   "name": "Any supported placement",
+   "reading": "Among black objects categorized as bowls, pick the one minimizing horizontal center-to-center distance to the plate and place it at any stable pose where the plate directly supports its base, including off-center poses."
+  }
+ ],
+ "raw": "(from the new-prompt check, 2026-12-10)"
+}

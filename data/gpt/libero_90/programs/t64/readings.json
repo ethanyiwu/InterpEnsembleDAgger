@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "Robot-frame centers",
+   "reading": "Select the bowls with the smallest and largest y center coordinates as right and left respectively, stack the right bowl upright on the left bowl, and move the stack to the tray's center."
+  },
+  {
+   "name": "Viewer-frame centers",
+   "reading": "Select the bowls whose projected centers are rightmost and leftmost in the viewer's image, stack the rightmost bowl upright on the leftmost bowl, and move the stack to the tray's center."
+  },
+  {
+   "name": "Bounding-box extremes",
+   "reading": "Select the bowl whose bounding box extends farthest toward negative y as right and the distinct bowl whose bounding box extends farthest toward positive y as left, stack the former on the latter, and move the stack to the tray's center."
+  },
+  {
+   "name": "Nested bowls",
+   "reading": "Select right and left bowls by smallest and largest y center coordinates, nest the right bowl inside the left bowl, and move the nested pair to the tray's center."
+  },
+  {
+   "name": "Transfer bowls separately",
+   "reading": "Select right and left bowls by smallest and largest y center coordinates, stack the right bowl on the left bowl, then transfer the bowls individually to the tray and reconstruct the same stack at its center."
+  },
+  {
+   "name": "Nearest clear tray location",
+   "reading": "Select right and left bowls by smallest and largest y center coordinates, stack the right bowl on the left bowl, and move the stack to the nearest unoccupied location where its footprint fits entirely inside the tray."
+  }
+ ],
+ "raw": "(from the new-prompt check, 2026-12-10)"
+}

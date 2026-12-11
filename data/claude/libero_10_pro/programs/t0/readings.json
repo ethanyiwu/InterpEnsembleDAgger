@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "exact-description match",
+   "reading": "Pick the single object whose description matches 'alphabet soup' and the single object whose description matches 'tomato sauce', and place each inside the basket."
+  },
+  {
+   "name": "category-wide cans",
+   "reading": "Treat 'alphabet soup' and 'tomato sauce' as referring to soup/sauce cans generally, and put every object of category 'can' whose description contains either phrase into the basket."
+  },
+  {
+   "name": "nearest instance to basket",
+   "reading": "If multiple objects match a name, choose for each name the instance whose center is closest (Euclidean 3D distance) to the basket, and place it in the basket."
+  },
+  {
+   "name": "nearest instance to robot",
+   "reading": "If multiple objects match a name, choose for each name the instance closest to the robot base (origin) in the xy-plane, and place it in the basket."
+  },
+  {
+   "name": "loose semantic match",
+   "reading": "Match 'tomato sauce' to any tomato-based condiment (including the ketchup bottle) and 'alphabet soup' to any soup item, placing all such matches into the basket."
+  },
+  {
+   "name": "any basket target",
+   "reading": "Place both items into whichever object has category 'basket' (or any container-like receptacle if no basket exists), choosing the receptacle nearest the objects when several exist."
+  }
+ ],
+ "raw": "[\n  {\"name\": \"exact-description match\", \"reading\": \"Pick the single object whose description matches 'alphabet soup' and the single object whose description matches 'tomato sauce', and place each inside the basket.\"},\n  {\"name\": \"category-wide cans\", \"reading\": \"Treat 'alphabet soup' and 'tomato sauce' as referring to soup/sauce cans generally, and put every object of category 'can' whose description contains either phrase into the basket.\"},\n  {\"name\": \"nearest instance to basket\", \"reading\": \"If multiple objects match a name, choose for each name the instance whose center is closest (Euclidean 3D distance) to the basket, and place it in the basket.\"},\n  {\"name\": \"nearest instance to robot\", \"reading\": \"If multiple objects match a name, choose for each name the instance closest to the robot base (origin) in the xy-plane, and place it in the basket.\"},\n  {\"name\": \"loose semantic match\", \"reading\": \"Match 'tomato sauce' to any tomato-based condiment (including the ketchup bottle) and 'alphabet soup' to any soup item, placing all such matches into the basket.\"},\n  {\"name\": \"any basket target\", \"reading\": \"Place both items into whichever object has category 'basket' (or any container-like receptacle if no basket exists), choosing the receptacle nearest the objects when several exist.\"}\n]\n"
+}

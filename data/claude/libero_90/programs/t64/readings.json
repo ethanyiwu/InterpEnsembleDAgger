@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "robot-frame y",
+   "reading": "The left bowl is the bowl with the larger y coordinate and the right bowl is the one with the smaller y; pick the right bowl, place it on the left bowl, then move the stacked pair into the tray."
+  },
+  {
+   "name": "viewer-facing frame",
+   "reading": "Left and right are judged from a viewer facing the robot across the table, so the left bowl is the one with the smaller y; pick the larger-y bowl, stack it on the smaller-y bowl, and put the stack in the tray."
+  },
+  {
+   "name": "bearing from robot base",
+   "reading": "Left and right are set by each bowl's horizontal angle from the robot base, atan2(y, x), rather than raw y; the bowl at the larger angle is left, and the other bowl is stacked on it before the stack goes into the tray."
+  },
+  {
+   "name": "relative to tray side",
+   "reading": "Left means the bowl nearer the tray's side of the table and right means the bowl farther from it; the farther bowl is stacked onto the nearer bowl and the stack is placed in the tray."
+  },
+  {
+   "name": "tray-first stacking",
+   "reading": "Using robot-frame y for left and right, first move the left bowl into the tray, then place the right bowl on top of it inside the tray, so each bowl is moved on its own instead of carrying a two-bowl stack."
+  },
+  {
+   "name": "broad bowl category",
+   "reading": "Left and right are ranked by y among all bowl-like containers (any bowl category or description, including dishes or cups), and the outermost left and right ones are chosen, stacked, and placed in the tray."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"robot-frame y\", \"reading\": \"The left bowl is the bowl with the larger y coordinate and the right bowl is the one with the smaller y; pick the right bowl, place it on the left bowl, then move the stacked pair into the tray.\"},\n  {\"name\": \"viewer-facing frame\", \"reading\": \"Left and right are judged from a viewer facing the robot across the table, so the left bowl is the one with the smaller y; pick the larger-y bowl, stack it on the smaller-y bowl, and put the stack in the tray.\"},\n  {\"name\": \"bearing from robot base\", \"reading\": \"Left and right are set by each bowl's horizontal angle from the robot base, atan2(y, x), rather than raw y; the bowl at the larger angle is left, and the other bowl is stacked on it before the stack goes into the tray.\"},\n  {\"name\": \"relative to tray side\", \"reading\": \"Left means the bowl nearer the tray's side of the table and right means the bowl farther from it; the farther bowl is stacked onto the nearer bowl and the stack is placed in the tray.\"},\n  {\"name\": \"tray-first stacking\", \"reading\": \"Using robot-frame y for left and right, first move the left bowl into the tray, then place the right bowl on top of it inside the tray, so each bowl is moved on its own instead of carrying a two-bowl stack.\"},\n  {\"name\": \"broad bowl category\", \"reading\": \"Left and right are ranked by y among all bowl-like containers (any bowl category or description, including dishes or cups), and the outermost left and right ones are chosen, stacked, and placed in the tray.\"}\n]\n```\n"
+}

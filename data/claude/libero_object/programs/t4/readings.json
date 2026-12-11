@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "dairy-only",
+   "reading": "Pick every dairy item (cream cheese, butter, milk) and place each in the basket, leaving juice and canned goods out."
+  },
+  {
+   "name": "perishables-incl-juice",
+   "reading": "Pick every item that is normally refrigerated, meaning the dairy items plus the orange juice carton, and place each in the basket, excluding shelf-stable cans."
+  },
+  {
+   "name": "cold-category-heuristic",
+   "reading": "Pick every object whose category is cream_cheese, carton, or a box described as butter (anything except cans and the basket) and place each in the basket."
+  },
+  {
+   "name": "all-but-cans-and-opened-sauce",
+   "reading": "Pick the dairy items and juice, and also the tomato sauce can (as it is refrigerated after opening), and place each in the basket, leaving only the soup can out."
+  },
+  {
+   "name": "single-nearest-fridge-item",
+   "reading": "Pick only the single refrigerated item (dairy or juice) closest to the basket in the horizontal x-y plane and place it in the basket."
+  },
+  {
+   "name": "milk-and-juice-cartons",
+   "reading": "Pick only the beverage cartons (milk and orange juice) as the canonical fridge items and place each in the basket."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"dairy-only\", \"reading\": \"Pick every dairy item (cream cheese, butter, milk) and place each in the basket, leaving juice and canned goods out.\"},\n  {\"name\": \"perishables-incl-juice\", \"reading\": \"Pick every item that is normally refrigerated, meaning the dairy items plus the orange juice carton, and place each in the basket, excluding shelf-stable cans.\"},\n  {\"name\": \"cold-category-heuristic\", \"reading\": \"Pick every object whose category is cream_cheese, carton, or a box described as butter (anything except cans and the basket) and place each in the basket.\"},\n  {\"name\": \"all-but-cans-and-opened-sauce\", \"reading\": \"Pick the dairy items and juice, and also the tomato sauce can (as it is refrigerated after opening), and place each in the basket, leaving only the soup can out.\"},\n  {\"name\": \"single-nearest-fridge-item\", \"reading\": \"Pick only the single refrigerated item (dairy or juice) closest to the basket in the horizontal x-y plane and place it in the basket.\"},\n  {\"name\": \"milk-and-juice-cartons\", \"reading\": \"Pick only the beverage cartons (milk and orange juice) as the canonical fridge items and place each in the basket.\"}\n]\n```\n"
+}

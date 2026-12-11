@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "nearest-3d-center",
+   "reading": "Pick the bowl whose center has the smallest 3D Euclidean distance to the ramekin's center, and place it on the plate."
+  },
+  {
+   "name": "nearest-2d-xy",
+   "reading": "Pick the bowl whose center has the smallest horizontal (x-y plane) distance to the ramekin's center, ignoring height, and place it on the plate."
+  },
+  {
+   "name": "nearest-bbox-gap",
+   "reading": "Pick the bowl whose bounding box has the smallest edge-to-edge gap to the ramekin's bounding box, and place it on the plate."
+  },
+  {
+   "name": "adjacent-threshold",
+   "reading": "Pick a bowl only if its bounding box lies within a small adjacency threshold (e.g., under 5 cm gap) of the ramekin, with no other object between them, and place it on the plate; do nothing if no bowl qualifies."
+  },
+  {
+   "name": "lateral-side-neighbor",
+   "reading": "Pick the bowl that sits beside the ramekin along the left-right (y) axis, i.e., closest in y-offset while roughly aligned in x, and place it on the plate."
+  },
+  {
+   "name": "any-dark-bowl-category",
+   "reading": "Treat any bowl-category object (regardless of whether its description says black) as a candidate, choose the one nearest to the ramekin in the x-y plane, and place it on the plate."
+  }
+ ],
+ "raw": "[{\"name\": \"nearest-3d-center\", \"reading\": \"Pick the bowl whose center has the smallest 3D Euclidean distance to the ramekin's center, and place it on the plate.\"}, {\"name\": \"nearest-2d-xy\", \"reading\": \"Pick the bowl whose center has the smallest horizontal (x-y plane) distance to the ramekin's center, ignoring height, and place it on the plate.\"}, {\"name\": \"nearest-bbox-gap\", \"reading\": \"Pick the bowl whose bounding box has the smallest edge-to-edge gap to the ramekin's bounding box, and place it on the plate.\"}, {\"name\": \"adjacent-threshold\", \"reading\": \"Pick a bowl only if its bounding box lies within a small adjacency threshold (e.g., under 5 cm gap) of the ramekin, with no other object between them, and place it on the plate; do nothing if no bowl qualifies.\"}, {\"name\": \"lateral-side-neighbor\", \"reading\": \"Pick the bowl that sits beside the ramekin along the left-right (y) axis, i.e., closest in y-offset while roughly aligned in x, and place it on the plate.\"}, {\"name\": \"any-dark-bowl-category\", \"reading\": \"Treat any bowl-category object (regardless of whether its description says black) as a candidate, choose the one nearest to the ramekin in the x-y plane, and place it on the plate.\"}]\n"
+}

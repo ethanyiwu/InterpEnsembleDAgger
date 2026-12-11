@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "all cans",
+   "reading": "Pick up every object whose category is 'can' (e.g., both the alphabet soup can and the tomato sauce can) and place each one inside the basket."
+  },
+  {
+   "name": "single nearest can to basket",
+   "reading": "Pick up only the one 'can' object whose center is closest in 3D Euclidean distance to the basket's center and place it inside the basket."
+  },
+  {
+   "name": "single nearest can to robot",
+   "reading": "Pick up only the one 'can' object closest to the robot base (origin) in horizontal xy distance and place it inside the basket."
+  },
+  {
+   "name": "broad canned/preserved food",
+   "reading": "Treat 'canned food' as any sealed shelf-stable packaged food (cans plus cartons, bottles, and boxes of food) and place all such items into the basket."
+  },
+  {
+   "name": "cans with food description",
+   "reading": "Pick up every object with category 'can' whose description names a food (soup, sauce, beans, etc.), excluding non-food cans like soda or spray cans, and place each in the basket."
+  },
+  {
+   "name": "first can listed",
+   "reading": "Pick up only the first object in the scene list with category 'can' and place it inside the basket."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"all cans\", \"reading\": \"Pick up every object whose category is 'can' (e.g., both the alphabet soup can and the tomato sauce can) and place each one inside the basket.\"},\n  {\"name\": \"single nearest can to basket\", \"reading\": \"Pick up only the one 'can' object whose center is closest in 3D Euclidean distance to the basket's center and place it inside the basket.\"},\n  {\"name\": \"single nearest can to robot\", \"reading\": \"Pick up only the one 'can' object closest to the robot base (origin) in horizontal xy distance and place it inside the basket.\"},\n  {\"name\": \"broad canned/preserved food\", \"reading\": \"Treat 'canned food' as any sealed shelf-stable packaged food (cans plus cartons, bottles, and boxes of food) and place all such items into the basket.\"},\n  {\"name\": \"cans with food description\", \"reading\": \"Pick up every object with category 'can' whose description names a food (soup, sauce, beans, etc.), excluding non-food cans like soda or spray cans, and place each in the basket.\"},\n  {\"name\": \"first can listed\", \"reading\": \"Pick up only the first object in the scene list with category 'can' and place it inside the basket.\"}\n]\n```\n"
+}

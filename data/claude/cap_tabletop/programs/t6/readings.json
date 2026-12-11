@@ -1,0 +1,25 @@
+{
+ "readings": [
+  {
+   "name": "blue-only",
+   "reading": "Pick up every block whose color is blue and place each in the yellow bowl."
+  },
+  {
+   "name": "blue-and-teal-family",
+   "reading": "Pick up every block whose color is in the ocean palette (blue, cyan, teal, turquoise, navy, aquamarine) and place each in the yellow bowl."
+  },
+  {
+   "name": "blue-and-green",
+   "reading": "Pick up every block whose color is blue or green (or blue-green shades), treating sea-green water tones as ocean-colored, and place each in the yellow bowl."
+  },
+  {
+   "name": "single-best-match",
+   "reading": "Pick up only the one block whose color is closest to a canonical ocean blue and place it in the yellow bowl."
+  },
+  {
+   "name": "hue-threshold",
+   "reading": "Pick up every block whose color hue falls within a fixed angular range around ocean blue (roughly 180\u2013240 degrees) and place each in the yellow bowl."
+  }
+ ],
+ "raw": "[\n{\"name\": \"blue-only\", \"reading\": \"Pick up every block whose color is blue and place each in the yellow bowl.\"},\n{\"name\": \"blue-and-teal-family\", \"reading\": \"Pick up every block whose color is in the ocean palette (blue, cyan, teal, turquoise, navy, aquamarine) and place each in the yellow bowl.\"},\n{\"name\": \"blue-and-green\", \"reading\": \"Pick up every block whose color is blue or green (or blue-green shades), treating sea-green water tones as ocean-colored, and place each in the yellow bowl.\"},\n{\"name\": \"single-best-match\", \"reading\": \"Pick up only the one block whose color is closest to a canonical ocean blue and place it in the yellow bowl.\"},\n{\"name\": \"hue-threshold\", \"reading\": \"Pick up every block whose color hue falls within a fixed angular range around ocean blue (roughly 180\u2013240 degrees) and place each in the yellow bowl.\"}\n]\n"
+}

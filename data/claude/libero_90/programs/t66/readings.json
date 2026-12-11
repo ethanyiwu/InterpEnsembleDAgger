@@ -1,0 +1,29 @@
+{
+ "readings": [
+  {
+   "name": "robot-frame rightmost plate",
+   "reading": "Pick the mug whose description is exactly 'red mug' and place it on the plate with the smallest y coordinate (furthest to the robot's right)."
+  },
+  {
+   "name": "viewer-frame rightmost plate",
+   "reading": "Pick the 'red mug' and place it on the plate with the largest y coordinate, treating 'right' from the view of a person facing the robot across the table."
+  },
+  {
+   "name": "right of the mug",
+   "reading": "Pick the 'red mug' and place it on the plate that lies at a smaller y than the red mug's own position, choosing the nearest such plate if several qualify."
+  },
+  {
+   "name": "right half of table",
+   "reading": "Pick the 'red mug' and place it on a plate whose y coordinate is negative (right of the robot's centerline), choosing the one closest to the centerline if several qualify."
+  },
+  {
+   "name": "angle-based right",
+   "reading": "Pick the 'red mug' and place it on the plate with the most negative bearing angle atan2(y, x) from the robot base, so 'right' is measured by direction rather than by y offset."
+  },
+  {
+   "name": "any red-containing mug",
+   "reading": "Pick any mug whose description includes the word 'red', including multicolor mugs such as 'red and white mug', preferring the one described purely as red, and place it on the plate with the smallest y coordinate."
+  }
+ ],
+ "raw": "```json\n[\n  {\"name\": \"robot-frame rightmost plate\", \"reading\": \"Pick the mug whose description is exactly 'red mug' and place it on the plate with the smallest y coordinate (furthest to the robot's right).\"},\n  {\"name\": \"viewer-frame rightmost plate\", \"reading\": \"Pick the 'red mug' and place it on the plate with the largest y coordinate, treating 'right' from the view of a person facing the robot across the table.\"},\n  {\"name\": \"right of the mug\", \"reading\": \"Pick the 'red mug' and place it on the plate that lies at a smaller y than the red mug's own position, choosing the nearest such plate if several qualify.\"},\n  {\"name\": \"right half of table\", \"reading\": \"Pick the 'red mug' and place it on a plate whose y coordinate is negative (right of the robot's centerline), choosing the one closest to the centerline if several qualify.\"},\n  {\"name\": \"angle-based right\", \"reading\": \"Pick the 'red mug' and place it on the plate with the most negative bearing angle atan2(y, x) from the robot base, so 'right' is measured by direction rather than by y offset.\"},\n  {\"name\": \"any red-containing mug\", \"reading\": \"Pick any mug whose description includes the word 'red', including multicolor mugs such as 'red and white mug', preferring the one described purely as red, and place it on the plate with the smallest y coordinate.\"}\n]\n```\n"
+}
